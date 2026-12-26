@@ -17,8 +17,8 @@ DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Rama Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 5\,
-  7:07 to 9:03 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
- shi/
+  8:07 to 10:03 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekad
+ ashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -50,8 +50,8 @@ DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Devutthana Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
- , 7:32 to 9:19 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekad
- ashi/
+ , 8:32 to 10:19 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/eka
+ dashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -83,8 +83,8 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Utpanna Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
-  7:51 to 9:32 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
- shi/
+  8:51 to 10:32 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekad
+ ashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -116,8 +116,8 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mokshada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, December 20\, 
- 12:59 to 2:38 PM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
- shi/
+ 1:59 to 3:38 PM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
+ hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -148,9 +148,9 @@ DTSTAMP:20261031T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Saphala Ekadashi
-DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 3\, 9:
- 10 to 9:47 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadashi
- /
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 3\, 10
+ :10 to 10:47 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
+ hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -182,8 +182,8 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Pausha Putrada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
- 7:59 to 9:45 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
- hi/
+ 8:59 to 10:45 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
+ shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -215,8 +215,8 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Shattila Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, February 2\, 
- 7:42 to 9:36 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
- hi/
+ 8:42 to 10:36 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
+ shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -248,8 +248,8 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Jaya Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 17
- \, 9:16 to 9:21 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/eka
- dashi/
+ \, 10:16 to 10:21 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/e
+ kadashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -280,9 +280,9 @@ DTSTAMP:20261031T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Vijaya Ekadashi
-DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 6:
- 49 to 9:03 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadashi
- /
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 7:
+ 49 to 10:03 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadash
+ i/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -835,8 +835,8 @@ DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Devutthana Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 10
- \, 7:15 to 9:07 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/eka
- dashi/
+ \, 8:15 to 10:07 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ek
+ adashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -868,8 +868,8 @@ DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Utpanna Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 24
- \, 7:36 to 9:21 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/eka
- dashi/
+ \, 8:36 to 10:21 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ek
+ adashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -901,8 +901,8 @@ DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:Mokshada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
- 7:56 to 9:36 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
- hi/
+ 8:56 to 10:36 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
+ shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -934,8 +934,8 @@ DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Saphala Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
- 8:06 to 9:39 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
- hi/
+ 9:06 to 10:39 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
+ shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -967,7 +967,7 @@ DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280108
 SUMMARY:Pausha Putrada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, January 8\, 
- 1:10 to 2:51 PM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
+ 2:10 to 3:51 PM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekadas
  hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -1000,8 +1000,8 @@ DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:Shattila Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, January 22\,
-  7:56 to 9:43 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekada
- shi/
+  8:56 to 10:43 AM.\nTimes for Vancouver.\nhttps://easypanchang.com/ekad
+ ashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM

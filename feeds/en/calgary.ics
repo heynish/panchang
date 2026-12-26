@@ -17,8 +17,8 @@ DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Rama Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 5\,
-  7:36 to 9:29 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
- i/
+  8:36 to 10:29 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
+ hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -50,7 +50,7 @@ DTSTART;VALUE=DATE:20261106
 DTEND;VALUE=DATE:20261107
 SUMMARY:Dhanteras
 DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
- or something for the kitchen.\nPrayers 5:20 to 6:58 PM.\nTimes for Calg
+ or something for the kitchen.\nPrayers 6:20 to 7:58 PM.\nTimes for Calg
  ary.\nhttps://easypanchang.com/diwali/
 URL:https://easypanchang.com/diwali/
 TRANSP:TRANSPARENT
@@ -83,7 +83,7 @@ DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
 SUMMARY:Diwali
 DESCRIPTION:The festival of lights\, on the night of the new Moon.\nPraye
- rs 5:11 to 6:49 PM.\nThe day of the new Moon\, when families remember t
+ rs 6:11 to 7:49 PM.\nThe day of the new Moon\, when families remember t
  heir ancestors.\nTimes for Calgary.\nhttps://easypanchang.com/diwali/
 URL:https://easypanchang.com/diwali/
 TRANSP:TRANSPARENT
@@ -100,7 +100,7 @@ DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261110
 SUMMARY:Govardhan Puja
 DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
- in of food is offered.\nPrayers 3:06 to 4:57 PM.\nTimes for Calgary.\nh
+ in of food is offered.\nPrayers 4:06 to 5:57 PM.\nTimes for Calgary.\nh
  ttps://easypanchang.com/diwali/
 URL:https://easypanchang.com/diwali/
 TRANSP:TRANSPARENT
@@ -149,8 +149,8 @@ DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:Devutthana Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
- , 8:03 to 9:47 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
- hi/
+ , 9:03 to 10:47 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekada
+ shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -202,7 +202,7 @@ DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:Utpanna Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
-  8:23 to 10:01 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
+  9:23 to 11:01 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
  hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -251,7 +251,7 @@ DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
 SUMMARY:Mokshada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, December 20\, 
- 1:21 to 2:56 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
+ 2:21 to 3:56 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
  /
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -299,8 +299,8 @@ DTSTAMP:20261031T000000Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:Saphala Ekadashi
-DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 3\, 10
- :10 to 10:16 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 3\, 11
+ :10 to 11:16 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
  /
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -383,7 +383,7 @@ DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270119
 SUMMARY:Pausha Putrada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
- 8:30 to 10:13 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
+ 9:30 to 11:13 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
  i/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -432,7 +432,7 @@ DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270202
 SUMMARY:Shattila Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, February 2\, 
- 8:12 to 10:03 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
+ 9:12 to 11:03 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
  i/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -481,8 +481,8 @@ DTSTART;VALUE=DATE:20270211
 DTEND;VALUE=DATE:20270212
 SUMMARY:Vasant Panchami
 DESCRIPTION:Spring arrives. People wear yellow and pray to Saraswati.\nPr
- ayers 7:56 AM to 12:51 PM.\nTimes for Calgary.\nhttps://easypanchang.c
- om/vasant-panchami/
+ ayers 8:56 AM to 1:51 PM.\nTimes for Calgary.\nhttps://easypanchang.co
+ m/vasant-panchami/
 URL:https://easypanchang.com/vasant-panchami/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -498,7 +498,7 @@ DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270217
 SUMMARY:Jaya Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 17
- \, 1:52 to 3:54 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekada
+ \, 2:52 to 4:54 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekada
  shi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -546,8 +546,8 @@ DTSTAMP:20261031T000000Z
 DTSTART;VALUE=DATE:20270303
 DTEND;VALUE=DATE:20270304
 SUMMARY:Vijaya Ekadashi
-DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 7:
- 14 to 9:28 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi/
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 8:
+ 14 to 10:28 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -579,8 +579,8 @@ DTSTART;VALUE=DATE:20270305
 DTEND;VALUE=DATE:20270306
 SUMMARY:Maha Shivaratri
 DESCRIPTION:The great night of Shiva. People fast and stay awake all nigh
- t.\nPrayers 12:22 to 1:13 AM.\nTimes for Calgary.\nhttps://easypanchang
- .com/maha-shivratri/
+ t.\nPrayers 1:22 to 2:13 AM.\nTimes for Calgary.\nhttps://easypanchang.
+ com/maha-shivratri/
 URL:https://easypanchang.com/maha-shivratri/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1691,8 +1691,8 @@ DTSTART;VALUE=DATE:20271109
 DTEND;VALUE=DATE:20271110
 SUMMARY:Devutthana Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 10
- \, 7:44 to 9:35 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekada
- shi/
+ \, 8:44 to 10:35 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekad
+ ashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1741,8 +1741,8 @@ DTSTART;VALUE=DATE:20271123
 DTEND;VALUE=DATE:20271124
 SUMMARY:Utpanna Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 24
- \, 8:07 to 9:50 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekada
- shi/
+ \, 9:07 to 10:50 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekad
+ ashi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
@@ -1790,7 +1790,7 @@ DTSTART;VALUE=DATE:20271209
 DTEND;VALUE=DATE:20271210
 SUMMARY:Mokshada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
- 8:29 to 10:05 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
+ 9:29 to 11:05 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
  i/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -1856,7 +1856,7 @@ DTSTART;VALUE=DATE:20271223
 DTEND;VALUE=DATE:20271224
 SUMMARY:Saphala Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
- 8:39 to 10:14 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
+ 9:39 to 11:14 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadash
  i/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -1906,7 +1906,7 @@ DTSTART;VALUE=DATE:20280107
 DTEND;VALUE=DATE:20280108
 SUMMARY:Pausha Putrada Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, January 8\, 
- 1:32 to 3:10 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
+ 2:32 to 4:10 PM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadashi
  /
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
@@ -1988,7 +1988,7 @@ DTSTART;VALUE=DATE:20280121
 DTEND;VALUE=DATE:20280122
 SUMMARY:Shattila Ekadashi
 DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, January 22\,
-  8:27 to 10:11 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
+  9:27 to 11:11 AM.\nTimes for Calgary.\nhttps://easypanchang.com/ekadas
  hi/
 URL:https://easypanchang.com/ekadashi/
 TRANSP:TRANSPARENT
