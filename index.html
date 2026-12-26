@@ -92,7 +92,10 @@ h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 #days .now::before{content:"";position:absolute;top:0;left:16%;right:16%;height:4px;background:var(--gold)}
 
 .part{padding:44px var(--x) 0;max-width:1480px;margin:0 auto}
-#more{padding-bottom:64px}
+#pages{padding-bottom:64px}
+#pages p{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:14px;font-size:19px;font-weight:600}
+#pages a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
+#pages a:hover{color:var(--gold)}
 #lead{margin-top:10px;font-size:18px;line-height:1.42;text-wrap:pretty}
 #mid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 72px;padding-top:26px}
 #hours{list-style:none;margin:22px 0 0;padding:0}
@@ -218,6 +221,7 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <section id="soon"><h2>Coming up</h2><div id="list"></div></section></div>
 <section class="part" id="more"><h2>What the words mean</h2><dl id="words"></dl></section>
 </main>
+<nav class="part" id="pages"><h2>Pages to save or share</h2><p><a href="tithi-today/">Today's tithi</a><a href="ekadashi/">All Ekadashi dates</a><a href="purnima/">All Purnima dates</a><a href="amavasya/">All Amavasya dates</a></p><p lang="hi"><a href="hi/aaj-ki-tithi/">आज की तिथि</a><a href="hi/ekadashi-kab-hai/">एकादशी कब है?</a><a href="hi/purnima-kab-hai/">पूर्णिमा कब है?</a><a href="hi/amavasya-kab-hai/">अमावस्या कब है?</a></p></nav>
 <footer><h2>About the times</h2><div>
 <p>Tithi and nakshatra times are within 15 seconds of NASA's data for 2026 and 2027.</p>
 <p>Fasts, festivals and prayer times follow the North Indian calendar. The festival dates for 2026 and 2027 were compared with the holiday lists of the Indian government and with three other calendars. Calendars sometimes differ by a day, and so may your family or temple, so ask them when it matters.</p>
@@ -227,6 +231,6 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p></div></footer>
 <dialog id="dlg"><div id="pick"><h2>Where are you?</h2><input id="q" type="text" placeholder="Type a city" aria-label="City" autocomplete="off" spellcheck="false" enterkeyhint="search"><button id="here">Use my location</button><p id="msg" hidden></p><ul id="res"></ul></div></dialog>
 <dialog id="gd"><div id="guide"></div></dialog>
-<script type="module" src="app.js?my4cluqb"></script>
+<script type="module" src="app.js?my4e6mwa"></script>
 </body>
 </html>

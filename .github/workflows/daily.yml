@@ -1,0 +1,32 @@
+# Writes today's date and tithi into the small pages, a few minutes after midnight in India. The second run is there in case the first one is skipped.
+name: Pages of the day
+on:
+  schedule:
+    - cron: '37 18 * * *'
+    - cron: '47 20 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: daily
+jobs:
+  pages:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node .github/make.mjs . https://heynish.github.io/panchang/
+      - name: Publish when something changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Pages for $(TZ=Asia/Kolkata date +%F)"
+          git push
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
