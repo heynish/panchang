@@ -1,0 +1,2097 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Edinburgh
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Edinburgh.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261104-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 5\,
+  12:50 to 2:37 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T124934Z
+DTEND:20261105T143646Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 4:36 to 6:06 PM.\nTimes for Edin
+ burgh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:Choti Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nTimes for Ed
+ inburgh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Diwali
+DESCRIPTION:The festival of lights\, on the night of the new Moon.\nPraye
+ rs 4:28 to 5:58 PM.\nThe day of the new Moon\, when families remember t
+ heir ancestors.\nTimes for Edinburgh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nPrayers 2:32 to 4:16 PM.\nTimes for Edinburgh.\
+ nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Edinburgh.\nhttps:
+ //easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
+ , 8:01 to 9:36 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T080102Z
+DTEND:20261121T093558Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:Dev Diwali
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nTimes for
+  Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Guru Nanak Jayanti and Karthigai Deepam and Purnima
+DESCRIPTION:The birthday of Guru Nanak\, who founded Sikhism.\nLamps are 
+ lit in homes and temples across Tamil Nadu.\nThe day of the full Moon.\n
+ Times for Edinburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Nanak Jayanti and Karthigai Deepam and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  8:25 to 9:53 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T082528Z
+DTEND:20261205T095234Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 8:42 to 10:06 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T084203Z
+DTEND:20261221T100534Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 8:
+ 43 to 10:09 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T084239Z
+DTEND:20270104T100841Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Edinburgh.\nhttps://easypanchang.com/m
+ akar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 8:29 to 10:03 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T082901Z
+DTEND:20270119T100253Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Edinburgh.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, February 2\, 
+ 1:19 to 3:03 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T131857Z
+DTEND:20270202T150317Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:Spring arrives. People wear yellow and pray to Saraswati.\nPr
+ ayers 7:47 AM to 12:27 PM.\nTimes for Edinburgh.\nhttps://easypanchang
+ .com/vasant-panchami/
+URL:https://easypanchang.com/vasant-panchami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vasant Panchami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 7:32 to 8:58 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T073135Z
+DTEND:20270218T085755Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Thai Pusam and Purnima
+DESCRIPTION:A festival for Murugan.\nThe day of the full Moon.\nTimes for
+  Edinburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Thai Pusam and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 8:
+ 32 to 9:08 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T083151Z
+DTEND:20270304T090824Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:The great night of Shiva. People fast and stay awake all nigh
+ t.\nPrayers 11:58 PM to 12:49 AM.\nTimes for Edinburgh.\nhttps://easyp
+ anchang.com/maha-shivratri/
+URL:https://easypanchang.com/maha-shivratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Shivaratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Sunday\, March 7
+ .\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 6:1
+ 8 to 8:44 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T061826Z
+DTEND:20270319T084332Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Holika Dahan
+DESCRIPTION:Bonfires on the evening before Holi.\nPrayers 11:45 PM to 12
+ :19 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holika Dahan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:The festival of colours.\nThe day of the full Moon.\nPeople w
+ ho fast do so the day before\, on Sunday\, March 21.\nTimes for Edinburg
+ h.\nhttps://easypanchang.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 6:
+ 39 to 9:18 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T053901Z
+DTEND:20270403T081807Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
+DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
+ ess Durga in spring.\nPrayers 6:29 to 11:00 AM.\nTimes for Edinburgh.\n
+ https://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ugadi and Gudi Padwa and Chaitra Navratri begins
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Puthandu and Vaisakhi and Rama Navami
+DESCRIPTION:The Tamil New Year.\nNew Year and harvest festival in Punjab.
+ \nThe birthday of Rama.\nPrayers 11:49 AM to 2:38 PM.\nTimes for Edinb
+ urgh.\nhttps://easypanchang.com/ram-navami/
+URL:https://easypanchang.com/ram-navami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Puthandu and Vaisakhi and Rama Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Vishu
+DESCRIPTION:New Year in Kerala.\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vishu
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 17\, 2
+ :39 to 5:31 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T133903Z
+DTEND:20270417T163101Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hanuman Jayanti and Purnima
+DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
+ r Edinburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hanuman Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 5:25 t
+ o 8:31 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T042518Z
+DTEND:20270503T073120Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Edinburgh.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Wednesday\, May 
+ 5.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270508-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 7
+ :13 AM to 1:10 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/tit
+ hi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Akshaya Tritiya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 4:57 
+ to 8:14 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T035711Z
+DTEND:20270517T071414Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:The birth and the enlightenment of the Buddha.\nThe day of th
+ e full Moon.\nPeople who fast do so the day before\, on Wednesday\, May 
+ 19.\nTimes for Edinburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Buddha Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 1\, 2:54
+  to 6:20 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T135408Z
+DTEND:20270601T172021Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 4:2
+ 6 to 7:57 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T032623Z
+DTEND:20270615T065711Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 4:3
+ 1 to 8:01 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T033122Z
+DTEND:20270701T070123Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270703-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra
+DESCRIPTION:The chariot festival of Jagannath.\nTimes for Edinburgh.\nhtt
+ ps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rath Yatra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 4:
+ 48 to 8:12 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T034739Z
+DTEND:20270715T071154Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:A day to thank your teachers.\nThe day of the full Moon.\nPeo
+ ple who fast do so the day before\, on Saturday\, July 17.\nTimes for Ed
+ inburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 6:00
+  to 8:27 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045950Z
+DTEND:20270730T072707Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Sunday\, August 
+ 1.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 5:
+ 39 to 8:42 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T043927Z
+DTEND:20270813T074229Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:Raksha Bandhan
+DESCRIPTION:Sisters tie a rakhi on the wrist of their brothers.\nTimes fo
+ r Edinburgh.\nhttps://easypanchang.com/raksha-bandhan/
+URL:https://easypanchang.com/raksha-bandhan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Raksha Bandhan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nPeople who fast do so the day befo
+ re\, on Monday\, August 16.\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:The birthday of Krishna\, celebrated at midnight.\nPrayers 12
+ :56 to 1:35 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/janmash
+ tami/
+URL:https://easypanchang.com/janmashtami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janmashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, August 28\, 
+ 2:38 to 5:28 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T133820Z
+DTEND:20270828T162812Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The birthday of Ganesha. Ten days of celebration begin.\nPray
+ ers 11:49 AM to 2:34 PM.\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ganesh-chaturthi/
+URL:https://easypanchang.com/ganesh-chaturthi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ganesh Chaturthi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  6:38 to 9:14 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T053759Z
+DTEND:20270912T081411Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:The harvest festival of Kerala\, with flower carpets and a bi
+ g feast.\nTimes for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Onam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:The statues of Ganesha are taken to the water.\nTimes for Edi
+ nburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anant Chaturdashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  7:07 to 9:30 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T060713Z
+DTEND:20270927T082938Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya
+DESCRIPTION:The most important day to remember ancestors.\nThe day of the
+  new Moon\, when families remember their ancestors.\nTimes for Edinburgh
+ .\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mahalaya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights for the goddess Durga.\nPrayers 7:13 to 9:04 AM.
+ \nTimes for Edinburgh.\nhttps://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navratri begins
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Durga Ashtami
+DESCRIPTION:The 8th day of Navratri.\nTimes for Edinburgh.\nhttps://easyp
+ anchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Durga Ashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Maha Navami
+DESCRIPTION:The 9th day of Navratri.\nTimes for Edinburgh.\nhttps://easyp
+ anchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. Figures of Ravana are burned.\nPrayers 2
+ :49 to 3:33 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/tithi-t
+ oday/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dussehra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 7:37 to 9:46 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T063712Z
+DTEND:20271012T084551Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Sharad Purnima
+DESCRIPTION:The harvest full Moon. Sweet rice is left out in the moonligh
+ t.\nTimes for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sharad Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karwa Chauth
+DESCRIPTION:Married women fast from sunrise until they see the Moon.\nPra
+ yers 6:05 to 7:28 PM.\nThe Moon rises at 6:41 PM.\nTimes for Edinburgh
+ .\nhttps://easypanchang.com/karwa-chauth/
+URL:https://easypanchang.com/karwa-chauth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karwa Chauth
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 8:06 to 10:02 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T070614Z
+DTEND:20271026T090216Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 5:44 to 6:20 PM.\nTimes for Edin
+ burgh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Choti Diwali and Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nThe festival
+  of lights\, on the night of the new Moon.\nPrayers 6:12 to 7:42 PM.\nT
+ imes for Edinburgh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali and Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Govardhan Puja and Amavasya
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nPrayers 3:46 to 5:40 PM.\nThe day of the new Mo
+ on\, when families remember their ancestors.\nTimes for Edinburgh.\nhttp
+ s://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja and Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Edinburgh.\nhttps:
+ //easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 10
+ \, 12:48 to 2:31 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T124757Z
+DTEND:20271110T143115Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Edinburgh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Dev Diwali and Guru Nanak Jayanti and Purnima
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nThe birth
+ day of Guru Nanak\, who founded Sikhism.\nThe day of the full Moon.\nTim
+ es for Edinburgh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali and Guru Nanak Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, November 24
+ \, 12:46 to 2:19 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T124540Z
+DTEND:20271124T141848Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 8:32 to 9:57 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T083157Z
+DTEND:20271210T095718Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271211-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:Karthigai Deepam
+DESCRIPTION:Lamps are lit in homes and temples across Tamil Nadu.\nTimes 
+ for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karthigai Deepam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 8:43 to 10:07 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T084314Z
+DTEND:20271224T100650Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 8:
+ 40 to 10:08 AM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T083948Z
+DTEND:20280109T100750Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Edinburgh.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280111-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Edinburgh.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Edinburgh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Edinburgh.\nhttps://easypanchang.com/m
+ akar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, January 22\,
+  1:54 to 2:48 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-eat-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T135417Z
+DTEND:20280122T144806Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Edinburgh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-edinburgh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Edinburgh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

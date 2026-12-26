@@ -1,0 +1,1019 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Ekadashi\, Bangkok
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Bangkok.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 6
+ :14 to 8:33 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T231401Z
+DTEND:20261106T013301Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com/e
+ kadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, November 22\, 
+ 6:21 to 6:27 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T232050Z
+DTEND:20261121T232647Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Bangkok.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  7:32 to 8:44 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T003148Z
+DTEND:20261205T014400Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 6:36 to 8:52 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261220T233623Z
+DTEND:20261221T015212Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 6:
+ 42 to 8:59 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270103T234225Z
+DTEND:20270104T015832Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 2:33 to 3:54 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T073245Z
+DTEND:20270119T085420Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Bangkok.\nhttps://easypanc
+ hang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 6:45 to 9:04 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T234453Z
+DTEND:20270203T020339Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 6:40 to 9:01 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270217T234008Z
+DTEND:20270218T020053Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com/e
+ kadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 5\, 6:32
+  to 8:55 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T233217Z
+DTEND:20270305T015514Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 8:4
+ 3 to 8:48 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014255Z
+DTEND:20270319T014821Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 1:
+ 35 to 4:03 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T063512Z
+DTEND:20270403T090236Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Bangkok.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 18\, 6:0
+ 3 to 8:33 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T230328Z
+DTEND:20270418T013306Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 5:56 t
+ o 8:27 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270502T225548Z
+DTEND:20270503T012729Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 5:51 
+ to 8:24 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T225111Z
+DTEND:20270517T012429Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, June 2\, 5:
+ 49 to 8:24 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T224920Z
+DTEND:20270602T012359Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 1:3
+ 6 to 4:11 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T063601Z
+DTEND:20270615T091113Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 5:5
+ 4 to 8:29 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T225400Z
+DTEND:20270701T012906Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 5:
+ 58 to 8:32 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T225800Z
+DTEND:20270715T013222Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Bangkok.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 1:41
+  to 4:14 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T064053Z
+DTEND:20270730T091352Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 1:
+ 39 to 4:10 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T063832Z
+DTEND:20270813T090949Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Bangkok.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, August 29\, 6:
+ 06 to 8:35 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T230617Z
+DTEND:20270829T013522Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  6:07 to 8:34 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270911T230650Z
+DTEND:20270912T013351Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  6:07 to 8:32 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270926T230713Z
+DTEND:20270927T013157Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 6:08 to 8:31 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271011T230819Z
+DTEND:20271012T013047Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Bangkok.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 1:12 to 3:33 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T061209Z
+DTEND:20271026T083238Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.com/e
+ kadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 6:16 to 8:34 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T231547Z
+DTEND:20271111T013413Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Bangkok.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 6:22 to 8:39 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T232212Z
+DTEND:20271125T013913Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 1:19 to 3:35 PM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T061831Z
+DTEND:20271210T083435Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 6:41 to 8:54 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271223T234107Z
+DTEND:20271224T015333Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 6:
+ 44 to 9:00 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280108T234353Z
+DTEND:20280109T020015Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Bangkok.\nhttps://easypanc
+ hang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 6
+ :46 to 9:03 AM.\nTimes for Bangkok.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-bangkok-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T234553Z
+DTEND:20280123T020324Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Bangkok.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

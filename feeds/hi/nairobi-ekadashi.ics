@@ -1,0 +1,1123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, एकादशी\, Nairo
+ bi
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Nairobi के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  6 नवंबर\, सुबह 6:11 से 8:01 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T031124Z
+DTEND:20261106T050107Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nNairobi के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, दोपहर 1:32 से 3:58 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T103140Z
+DTEND:20261121T125751Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 6:17 से 8:44 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T031726Z
+DTEND:20261205T054346Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 6:25 से 8:51 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T032445Z
+DTEND:20261221T055108Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 6:32 से 8:58 तक।\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T033137Z
+DTEND:20270104T055758Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nNairobi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, दोपहर 1:56 से शाम 4:23 तक
+ ।\nNairobi के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T105626Z
+DTEND:20270119T132239Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 3 फ
+ रवरी\, सुबह 6:41 से 9:07 तक।\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T034125Z
+DTEND:20270203T060726Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 6:42 से 9:08 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T034211Z
+DTEND:20270218T060758Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nNairobi के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 4 
+ मार्च\, दोपहर 1:57 से शाम 4:23 तक।
+ \nNairobi के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T105714Z
+DTEND:20270304T132248Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nNairobi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 6:37 से 9:03 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T033716Z
+DTEND:20270319T060235Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nNairobi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, सुबह 6:46 से 8:58 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T034600Z
+DTEND:20270403T055824Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 17 
+ अप्रैल\, दोपहर 1:45 से शाम 4:10 तक
+ ।\nNairobi के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T104450Z
+DTEND:20270417T130947Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nNairobi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 6:28 से 8:52 तक।\nNairobi के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T032739Z
+DTEND:20270503T055227Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 6:27 से 8:52 तक।\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T032724Z
+DTEND:20270517T055206Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 1 
+ जून\, दोपहर 1:43 से शाम 4:07 तक।\nNair
+ obi के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T104250Z
+DTEND:20270601T130727Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nNairobi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 6:32 से 8:56 तक।\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T033144Z
+DTEND:20270615T055619Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 6:35 से 9:00 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T033506Z
+DTEND:20270701T055941Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 6:37 से 9:02 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T033709Z
+DTEND:20270715T060147Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, सुबह 8:00 से 9:02 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045947Z
+DTEND:20270730T060209Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, सुबह 7:05 से 9:00 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T040523Z
+DTEND:20270813T060027Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Nairobi के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 29 
+ अगस्त\, सुबह 6:31 से 7:06 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270829T033120Z
+DTEND:20270829T040559Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nNairobi के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:26 से 8:51 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T032616Z
+DTEND:20270912T055125Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 6:20 से 8:46 तक।\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T032027Z
+DTEND:20270927T054548Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 6:15 से 8:41 तक।\nNairo
+ bi के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T031521Z
+DTEND:20271012T054056Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 6:18 से 8:38 तक।\nNairo
+ bi के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T031751Z
+DTEND:20271026T053801Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nNairobi के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 11
+  नवंबर\, सुबह 6:12 से 7:38 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T031135Z
+DTEND:20271111T043730Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 25
+  नवंबर\, सुबह 6:14 से 8:21 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T031400Z
+DTEND:20271125T052121Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, सुबह 6:44 से 8:46 तक।\nNairo
+ bi के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T034338Z
+DTEND:20271210T054548Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nNairobi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 6:26 से 8:53 तक।\nNairo
+ bi के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T032606Z
+DTEND:20271224T055230Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nNairobi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 6:34 से 9:00 तक।\nNairobi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T033347Z
+DTEND:20280109T060006Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nNairobi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 6:39 से 9:05 तक।\nNairobi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-nairobi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T033857Z
+DTEND:20280123T060507Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nNairobi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

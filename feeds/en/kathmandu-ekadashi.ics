@@ -1,0 +1,1028 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Ekadashi\, Kathmandu
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Kathmandu.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 6
+ :18 to 8:30 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T003249Z
+DTEND:20261106T024433Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
+ , 12:53 to 3:02 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T070826Z
+DTEND:20261121T091633Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Kathmandu.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  6:40 to 8:46 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T005447Z
+DTEND:20261205T030031Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 6:50 to 8:55 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T010457Z
+DTEND:20261221T030938Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 6:
+ 55 to 9:00 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T011003Z
+DTEND:20270104T031525Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 1:18 to 3:26 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T073314Z
+DTEND:20270119T094054Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Kathmandu.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 6:50 to 9:01 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T010433Z
+DTEND:20270203T031546Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 6:39 to 8:54 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T005355Z
+DTEND:20270218T030928Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 5\, 6:25
+  to 8:45 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T003939Z
+DTEND:20270305T025958Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 7:2
+ 8 to 8:34 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014259Z
+DTEND:20270319T024923Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 1:
+ 22 to 3:52 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T073716Z
+DTEND:20270403T100710Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Kathmandu.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 18\, 5:3
+ 7 to 7:58 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T235140Z
+DTEND:20270418T021234Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 5:23 t
+ o 8:02 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270502T233809Z
+DTEND:20270503T021713Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Kathmandu.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 5:14 
+ to 7:56 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T232852Z
+DTEND:20270517T021125Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, June 2\, 5:
+ 08 to 7:54 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T232310Z
+DTEND:20270602T020836Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 1:2
+ 7 to 4:14 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T074228Z
+DTEND:20270615T102905Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 5:1
+ 1 to 7:58 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T232626Z
+DTEND:20270701T021251Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 5:
+ 18 to 8:02 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T233234Z
+DTEND:20270715T021722Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Kathmandu.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 1:31
+  to 4:13 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T074557Z
+DTEND:20270730T102746Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 1:
+ 28 to 4:06 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T074236Z
+DTEND:20270813T102049Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Kathmandu.\nhttps://easy
+ panchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, August 29\, 5:
+ 41 to 8:14 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T235552Z
+DTEND:20270829T022921Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  5:47 to 8:16 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T000221Z
+DTEND:20270912T023123Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  5:54 to 8:18 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T000915Z
+DTEND:20270927T023324Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 6:02 to 8:21 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T001652Z
+DTEND:20271012T023610Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Kathmandu.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 12:55 to 3:10 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T071001Z
+DTEND:20271026T092458Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 6:21 to 8:32 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T003618Z
+DTEND:20271111T024647Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Kathmandu.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 6:32 to 8:39 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T004702Z
+DTEND:20271125T025423Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 12:59 to 3:04 PM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T071349Z
+DTEND:20271210T091903Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 6:51 to 8:56 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T010617Z
+DTEND:20271224T031059Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 6:
+ 56 to 9:02 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T011044Z
+DTEND:20280109T031641Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Kathmandu.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 6
+ :54 to 9:03 AM.\nTimes for Kathmandu.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-kathmandu-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T010917Z
+DTEND:20280123T031745Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Kathmandu.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

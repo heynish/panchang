@@ -1,0 +1,1013 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Ekadashi\, Durban
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Durban.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 4
+ :58 to 7:01 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T025739Z
+DTEND:20261106T050054Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
+ , 1:04 to 3:49 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T110422Z
+DTEND:20261121T134919Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Durban.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  4:47 to 7:35 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T024724Z
+DTEND:20261205T053503Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 4:52 to 7:41 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T025146Z
+DTEND:20261221T054037Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Durban.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 5:
+ 01 to 7:49 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T030030Z
+DTEND:20270104T054832Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 1:29 to 4:14 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T112901Z
+DTEND:20270119T141424Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Durban.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 5:26 to 8:07 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T032604Z
+DTEND:20270203T060724Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Durban.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 5:38 to 8:15 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T033827Z
+DTEND:20270218T061454Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, March 4\, 1:
+ 23 to 3:55 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T112308Z
+DTEND:20270304T135436Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 5:5
+ 8 to 8:24 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T035826Z
+DTEND:20270319T062427Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 6:
+ 07 to 8:28 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T040727Z
+DTEND:20270403T062804Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Durban.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 17\, 1
+ :03 to 3:19 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T110313Z
+DTEND:20270417T131902Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 6:26 t
+ o 8:36 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T042541Z
+DTEND:20270503T063628Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Durban.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 6:34 
+ to 8:42 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T043428Z
+DTEND:20270517T064132Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 1\, 12:5
+ 6 to 3:00 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T105542Z
+DTEND:20270601T125953Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/e
+ kadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 6:4
+ 9 to 8:52 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T044915Z
+DTEND:20270615T065205Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 6:5
+ 2 to 8:55 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T045209Z
+DTEND:20270701T065512Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 6:
+ 50 to 8:55 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T045004Z
+DTEND:20270715T065449Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Durban.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 7:00
+  to 8:51 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045951Z
+DTEND:20270730T065038Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 6:
+ 32 to 8:43 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T043137Z
+DTEND:20270813T064322Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Durban.\nhttps://easypan
+ chang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, August 28\, 
+ 2:26 to 3:22 PM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T122603Z
+DTEND:20270828T132209Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  5:58 to 8:20 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T035822Z
+DTEND:20270912T062001Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  5:40 to 8:07 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T033944Z
+DTEND:20270927T060643Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 5:22 to 7:54 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T032148Z
+DTEND:20271012T055409Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Durban.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 5:18 to 7:44 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T031758Z
+DTEND:20271026T054418Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Durban.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 4:54 to 6:38 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T025428Z
+DTEND:20271111T043737Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Durban.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 4:48 to 7:21 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T024823Z
+DTEND:20271125T052110Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 5:44 to 7:36 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T034346Z
+DTEND:20271210T053613Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Durban.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 4:53 to 7:42 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T025310Z
+DTEND:20271224T054200Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Durban.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 5:
+ 04 to 7:52 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T030413Z
+DTEND:20280109T055135Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Durban.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 5
+ :16 to 8:01 AM.\nTimes for Durban.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-durban-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T031611Z
+DTEND:20280123T060039Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Durban.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1013 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Ekadashi\, Jaipur
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Jaipur.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 6
+ :40 to 8:52 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T010951Z
+DTEND:20261106T032202Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
+ , 1:17 to 3:26 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T074652Z
+DTEND:20261121T095532Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  7:01 to 9:08 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T013118Z
+DTEND:20261205T033742Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 7:11 to 9:17 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T014122Z
+DTEND:20261221T034645Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 7:
+ 17 to 9:23 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T014631Z
+DTEND:20270104T035234Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 1:42 to 3:50 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T081140Z
+DTEND:20270119T101956Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Jaipur.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 7:12 to 9:23 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T014130Z
+DTEND:20270203T035311Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 7:01 to 9:17 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T013114Z
+DTEND:20270218T034707Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 5\, 6:47
+  to 9:08 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T011721Z
+DTEND:20270305T033751Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 7:1
+ 3 to 8:57 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014313Z
+DTEND:20270319T032729Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 1:
+ 45 to 4:15 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T081519Z
+DTEND:20270403T104504Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 18\, 6:0
+ 1 to 7:42 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270418T003033Z
+DTEND:20270418T021229Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 5:47 t
+ o 8:26 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T001724Z
+DTEND:20270503T025601Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 5:38 
+ to 8:20 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T000825Z
+DTEND:20270517T025025Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, June 2\, 5:
+ 33 to 8:18 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270602T000258Z
+DTEND:20270602T024744Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/e
+ kadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 8:1
+ 4 to 8:18 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T024410Z
+DTEND:20270615T024828Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 5:3
+ 6 to 8:22 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T000621Z
+DTEND:20270701T025203Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 5:
+ 42 to 8:26 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T001221Z
+DTEND:20270715T025629Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 1:54
+  to 4:35 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T082348Z
+DTEND:20270730T110504Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 1:
+ 51 to 4:28 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T082031Z
+DTEND:20270813T105818Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Jaipur.\nhttps://easypan
+ chang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, August 29\, 6:
+ 05 to 8:38 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270829T003442Z
+DTEND:20270829T030754Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  6:11 to 8:40 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T004049Z
+DTEND:20270912T030943Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  6:17 to 8:42 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T004719Z
+DTEND:20270927T031130Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 6:25 to 8:44 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T005432Z
+DTEND:20271012T031401Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 8:48 to 8:48 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T031742Z
+DTEND:20271026T031744Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com/ek
+ adashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 6:43 to 8:54 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T011314Z
+DTEND:20271111T032412Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 6:54 to 9:02 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T012342Z
+DTEND:20271125T033138Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 1:22 to 3:28 PM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T075218Z
+DTEND:20271210T095812Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 7:13 to 9:18 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T014242Z
+DTEND:20271224T034805Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 7:
+ 17 to 9:24 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T014715Z
+DTEND:20280109T035351Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Jaipur.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 7
+ :16 to 9:25 AM.\nTimes for Jaipur.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-jaipur-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T014601Z
+DTEND:20280123T035503Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Jaipur.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,2082 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Melbourne
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Melbourne.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 6
+ :08 to 8:55 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T190818Z
+DTEND:20261105T215436Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 8:47 to 10:01 PM.\nTimes for Mel
+ bourne.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Choti Diwali and Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nThe festival
+  of lights\, on the night of the new Moon.\nPrayers 8:39 to 10:03 PM.\n
+ Times for Melbourne.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali and Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nPrayers 5:16 to 7:30 PM.\nTimes for Melbourne.\
+ nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Melbourne.\nhttps:
+ //easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, November 22\, 
+ 5:56 to 8:48 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T185536Z
+DTEND:20261121T214755Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Melbourne.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Dev Diwali and Guru Nanak Jayanti and Karthigai Deepam and Purnim
+ a
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nThe birth
+ day of Guru Nanak\, who founded Sikhism.\nLamps are lit in homes and tem
+ ples across Tamil Nadu.\nThe day of the full Moon.\nTimes for Melbourne.
+ \nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali and Guru Nanak Jayanti and Karthigai Deepam and Pu
+ rnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  2:39 to 5:34 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T033835Z
+DTEND:20261205T063421Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Tuesday\, Decemb
+ er 8.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 7:06 to 8:52 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261220T200535Z
+DTEND:20261220T215148Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Melbourne.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Melbourne.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 6:
+ 04 to 9:00 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270103T190340Z
+DTEND:20270103T220004Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Melbourne.\nhttps://easypanchang.com/m
+ akar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, January 20\
+ , 6:20 to 9:12 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T191935Z
+DTEND:20270119T221202Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Melbourne.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Melbourne.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 6:35 to 9:23 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T193524Z
+DTEND:20270202T222240Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Melbourne.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:Spring arrives. People wear yellow and pray to Saraswati.\nPr
+ ayers 8:35 AM to 1:34 PM.\nTimes for Melbourne.\nhttps://easypanchang.
+ com/vasant-panchami/
+URL:https://easypanchang.com/vasant-panchami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vasant Panchami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 6:52 to 9:33 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270217T195214Z
+DTEND:20270217T223251Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:Thai Pusam and Purnima
+DESCRIPTION:A festival for Murugan.\nThe day of the full Moon.\nPeople wh
+ o fast do so the day before\, on Saturday\, February 20.\nTimes for Melb
+ ourne.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Thai Pusam and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 5\, 7:08
+  to 9:41 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T200755Z
+DTEND:20270304T224119Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:The great night of Shiva. People fast and stay awake all nigh
+ t.\nPrayers 1:09 to 1:54 AM.\nTimes for Melbourne.\nhttps://easypanchan
+ g.com/maha-shivratri/
+URL:https://easypanchang.com/maha-shivratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Shivaratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 2:4
+ 1 to 5:08 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T034101Z
+DTEND:20270319T060732Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holika Dahan and Purnima
+DESCRIPTION:Bonfires on the evening before Holi.\nPrayers 7:29 to 9:53 P
+ M.\nThe day of the full Moon.\nTimes for Melbourne.\nhttps://easypanchan
+ g.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holika Dahan and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270323-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:Holi
+DESCRIPTION:The festival of colours.\nTimes for Melbourne.\nhttps://easyp
+ anchang.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270403-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 4\, 6:36
+  to 8:55 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270403-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T203611Z
+DTEND:20270403T225455Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Melbourne.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Tuesday\, April 
+ 6.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270408-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
+DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
+ ess Durga in spring.\nPrayers 6:40 to 8:59 AM.\nTimes for Melbourne.\nh
+ ttps://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ugadi and Gudi Padwa and Chaitra Navratri begins
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Puthandu and Vaisakhi and Vishu and Rama Navami
+DESCRIPTION:The Tamil New Year.\nNew Year and harvest festival in Punjab.
+ \nNew Year in Kerala.\nThe birthday of Rama.\nPrayers 11:13 AM to 1:27
+  PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ram-navami/
+URL:https://easypanchang.com/ram-navami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Puthandu and Vaisakhi and Vishu and Rama Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 18\, 6:4
+ 9 to 9:01 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T204851Z
+DTEND:20270417T230104Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:Hanuman Jayanti and Purnima
+DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nPeople w
+ ho fast do so the day before\, on Tuesday\, April 20.\nTimes for Melbour
+ ne.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hanuman Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 7:02 t
+ o 9:08 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270502T210224Z
+DTEND:20270502T230811Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Melbourne.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 7
+ :08 AM to 12:16 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ti
+ thi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Akshaya Tritiya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 7:15 
+ to 9:15 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T211440Z
+DTEND:20270516T231521Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:The birth and the enlightenment of the Buddha.\nThe day of th
+ e full Moon.\nTimes for Melbourne.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Buddha Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, June 2\, 7:
+ 27 to 9:23 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T212648Z
+DTEND:20270601T232316Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 1:1
+ 8 to 3:13 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T031751Z
+DTEND:20270615T051234Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270619-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nPeople who fast do so the day befo
+ re\, on Friday\, June 18.\nTimes for Melbourne.\nhttps://easypanchang.co
+ m/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 7:3
+ 7 to 9:32 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T213633Z
+DTEND:20270630T233131Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra
+DESCRIPTION:The chariot festival of Jagannath.\nTimes for Melbourne.\nhtt
+ ps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rath Yatra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 7:
+ 33 to 9:30 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T213257Z
+DTEND:20270714T233015Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Melbourne.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:A day to thank your teachers.\nThe day of the full Moon.\nTim
+ es for Melbourne.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 3:00
+  to 3:29 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045933Z
+DTEND:20270730T052914Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, August 14\, 
+ 7:07 to 9:14 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T210700Z
+DTEND:20270813T231416Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Melbourne.\nhttps://easy
+ panchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan and Purnima
+DESCRIPTION:Sisters tie a rakhi on the wrist of their brothers.\nPrayers 
+ 7:03 AM to 5:29 PM.\nThe day of the full Moon.\nTimes for Melbourne.\n
+ https://easypanchang.com/raksha-bandhan/
+URL:https://easypanchang.com/raksha-bandhan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Raksha Bandhan and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:The birthday of Krishna\, celebrated at midnight.\nPrayers 11
+ :56 PM to 12:48 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ja
+ nmashtami/
+URL:https://easypanchang.com/janmashtami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janmashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, August 29\, 6:
+ 47 to 9:01 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T204705Z
+DTEND:20270828T230052Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.com/
+ ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The birthday of Ganesha. Ten days of celebration begin.\nPray
+ ers 11:11 AM to 1:28 PM.\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ganesh-chaturthi/
+URL:https://easypanchang.com/ganesh-chaturthi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ganesh Chaturthi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  6:46 to 8:47 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270911T204547Z
+DTEND:20270911T224630Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:The harvest festival of Kerala\, with flower carpets and a bi
+ g feast.\nTimes for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Onam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:The statues of Ganesha are taken to the water.\nTimes for Mel
+ bourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anant Chaturdashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nPeople who fast do so the day befo
+ re\, on Wednesday\, September 15.\nTimes for Melbourne.\nhttps://easypan
+ chang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  6:03 to 8:30 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270926T200253Z
+DTEND:20270926T223023Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya
+DESCRIPTION:The most important day to remember ancestors.\nTimes for Melb
+ ourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mahalaya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Wednesday\, Sept
+ ember 29.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:Navratri begins
+DESCRIPTION:Nine nights for the goddess Durga.\nPrayers 5:57 to 6:42 AM.
+ \nTimes for Melbourne.\nhttps://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navratri begins
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Durga Ashtami and Maha Navami
+DESCRIPTION:The 8th day of Navratri.\nThe 9th day of Navratri.\nTimes for
+  Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Durga Ashtami and Maha Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. Figures of Ravana are burned.\nPrayers 3
+ :16 to 4:07 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/tithi-t
+ oday/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dussehra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 6:40 to 9:15 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271011T194012Z
+DTEND:20271011T221458Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Melbourne.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Sharad Purnima
+DESCRIPTION:The harvest full Moon. Sweet rice is left out in the moonligh
+ t.\nTimes for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sharad Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Melbourne.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271019-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:Karwa Chauth
+DESCRIPTION:Married women fast from sunrise until they see the Moon.\nPra
+ yers 7:41 to 8:46 PM.\nThe Moon rises at 11:59 PM.\nTimes for Melbourn
+ e.\nhttps://easypanchang.com/karwa-chauth/
+URL:https://easypanchang.com/karwa-chauth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karwa Chauth
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, October 27\
+ , 6:20 to 6:34 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T191952Z
+DTEND:20271026T193401Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 9:27 to 9:55 PM.\nTimes for Melb
+ ourne.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Choti Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nTimes for Me
+ lbourne.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:The festival of lights\, on the night of the new Moon.\nPraye
+ rs 9:19 to 9:56 PM.\nThe day of the new Moon\, when families remember t
+ heir ancestors.\nTimes for Melbourne.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nPrayers 5:09 to 7:52 PM.\nTimes for Melbourne.\
+ nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Melbourne.\nhttps:
+ //easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 6:04 to 8:52 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T190346Z
+DTEND:20271110T215201Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Melbourne.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Dev Diwali
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nTimes for
+  Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak Jayanti and Purnima
+DESCRIPTION:The birthday of Guru Nanak\, who founded Sikhism.\nThe day of
+  the full Moon.\nTimes for Melbourne.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Nanak Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 5:54 to 8:47 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T185412Z
+DTEND:20271124T214722Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Saturday\, Novem
+ ber 27.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 11\
+ , 5:51 to 8:24 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T185122Z
+DTEND:20271210T212344Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Melbourne.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Karthigai Deepam
+DESCRIPTION:Lamps are lit in homes and temples across Tamil Nadu.\nTimes 
+ for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karthigai Deepam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Melbourne.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 2:48 to 5:46 PM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T034804Z
+DTEND:20271224T064532Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Melbourne.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 6:
+ 41 to 9:03 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280108T194118Z
+DTEND:20280108T220328Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Melbourne.\nhttps://easypa
+ nchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280112-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Melbourne.\nhttps://easy
+ panchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Melbourne.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Melbourne.\nhttps://easypanchang.com/m
+ akar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 6
+ :23 to 9:14 AM.\nTimes for Melbourne.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T192237Z
+DTEND:20280122T221410Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Melbourne.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-melbourne-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Melbourne.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

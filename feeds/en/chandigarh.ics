@@ -1,0 +1,2103 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Easy Panchang\, Chandigarh
+X-WR-CALDESC:Festivals and fasts from easypanchang.com\, with the times f
+ or Chandigarh.
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, November 6\, 6
+ :41 to 8:51 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T011127Z
+DTEND:20261106T032123Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 6:01 to 7:55 PM.\nTimes for Chan
+ digarh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:Choti Diwali and Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nThe festival
+  of lights\, on the night of the new Moon.\nPrayers 5:53 to 7:48 PM.\nT
+ imes for Chandigarh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali and Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Sunday\, Novembe
+ r 8.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nTimes for Chandigarh.\nhttps://easypanchang.com/
+ diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Chandigarh.\nhttps
+ ://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, November 21\
+ , 1:11 to 3:17 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T074125Z
+DTEND:20261121T094712Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Chandigarh.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Dev Diwali and Guru Nanak Jayanti and Karthigai Deepam and Purnim
+ a
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nThe birth
+ day of Guru Nanak\, who founded Sikhism.\nLamps are lit in homes and tem
+ ples across Tamil Nadu.\nThe day of the full Moon.\nTimes for Chandigarh
+ .\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali and Guru Nanak Jayanti and Karthigai Deepam and Pu
+ rnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, December 5\,
+  7:06 to 9:09 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T013531Z
+DTEND:20261205T033837Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, December 21\, 
+ 7:16 to 9:18 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T014604Z
+DTEND:20261221T034757Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Chandigarh.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, January 4\, 7:
+ 21 to 9:24 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T015055Z
+DTEND:20270104T035336Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Chandigarh.\nhttps://easypanchang.com/
+ makar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, January 19\, 
+ 1:36 to 3:42 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T080612Z
+DTEND:20270119T101131Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Chandigarh.\nhttps://easyp
+ anchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, February 3\
+ , 7:13 to 9:23 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T014321Z
+DTEND:20270203T035243Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Chandigarh.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:Vasant Panchami
+DESCRIPTION:Spring arrives. People wear yellow and pray to Saraswati.\nPr
+ ayers 7:07 AM to 12:37 PM.\nTimes for Chandigarh.\nhttps://easypanchan
+ g.com/vasant-panchami/
+URL:https://easypanchang.com/vasant-panchami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vasant Panchami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:Jaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, February 18\
+ , 7:01 to 9:16 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T013115Z
+DTEND:20270218T034532Z
+SUMMARY:Break the fast
+DESCRIPTION:Jaya Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:Thai Pusam and Purnima
+DESCRIPTION:A festival for Murugan.\nThe day of the full Moon.\nTimes for
+  Chandigarh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Thai Pusam and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:Vijaya Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 5\, 6:45
+  to 9:05 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vijaya Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T011522Z
+DTEND:20270305T033504Z
+SUMMARY:Break the fast
+DESCRIPTION:Vijaya Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:Maha Shivaratri
+DESCRIPTION:The great night of Shiva. People fast and stay awake all nigh
+ t.\nPrayers 12:09 to 12:58 AM.\nTimes for Chandigarh.\nhttps://easypanc
+ hang.com/maha-shivratri/
+URL:https://easypanchang.com/maha-shivratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Shivaratri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Sunday\, March 7
+ .\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:Amalaki Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, March 19\, 7:1
+ 3 to 8:54 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amalaki Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014308Z
+DTEND:20270319T032334Z
+SUMMARY:Break the fast
+DESCRIPTION:Amalaki Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:Holika Dahan
+DESCRIPTION:Bonfires on the evening before Holi.\nPrayers 6:35 to 8:57 P
+ M.\nTimes for Chandigarh.\nhttps://easypanchang.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holika Dahan
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Holi
+DESCRIPTION:The festival of colours.\nThe day of the full Moon.\nTimes fo
+ r Chandigarh.\nhttps://easypanchang.com/holi/
+URL:https://easypanchang.com/holi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Holi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:Papmochani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Saturday\, April 3\, 1:
+ 42 to 4:12 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papmochani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T081145Z
+DTEND:20270403T104217Z
+SUMMARY:Break the fast
+DESCRIPTION:Papmochani Ekadashi\nTimes for Chandigarh.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
+DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
+ ess Durga in spring.\nPrayers 6:05 to 7:26 AM.\nTimes for Chandigarh.\n
+ https://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ugadi and Gudi Padwa and Chaitra Navratri begins
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:Puthandu and Vaisakhi
+DESCRIPTION:The Tamil New Year.\nNew Year and harvest festival in Punjab.
+ \nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Puthandu and Vaisakhi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Vishu and Rama Navami
+DESCRIPTION:New Year in Kerala.\nThe birthday of Rama.\nPrayers 11:06 AM
+  to 1:41 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ram-navam
+ i/
+URL:https://easypanchang.com/ram-navami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Vishu and Rama Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:Kamada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, April 18\, 5:5
+ 3 to 7:42 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270418T002238Z
+DTEND:20270418T021221Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamada Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:Hanuman Jayanti and Purnima
+DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
+ r Chandigarh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Hanuman Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:Varuthini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 3\, 5:38 t
+ o 8:19 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Varuthini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T000739Z
+DTEND:20270503T024835Z
+SUMMARY:Break the fast
+DESCRIPTION:Varuthini Ekadashi\nTimes for Chandigarh.\nhttps://easypancha
+ ng.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:Akshaya Tritiya
+DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 5
+ :33 to 9:04 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-
+ today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Akshaya Tritiya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:Mohini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, May 17\, 5:27 
+ to 8:12 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mohini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T235711Z
+DTEND:20270517T024204Z
+SUMMARY:Break the fast
+DESCRIPTION:Mohini Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:Buddha Purnima
+DESCRIPTION:The birth and the enlightenment of the Buddha.\nThe day of th
+ e full Moon.\nTimes for Chandigarh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Buddha Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Apara Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Wednesday\, June 2\, 5:
+ 20 to 8:09 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Apara Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T235029Z
+DTEND:20270602T023839Z
+SUMMARY:Break the fast
+DESCRIPTION:Apara Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.c
+ om/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:Nirjala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, June 15\, 1:4
+ 8 to 4:38 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Nirjala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T081804Z
+DTEND:20270615T110734Z
+SUMMARY:Break the fast
+DESCRIPTION:Nirjala Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:Yogini Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 1\, 5:2
+ 3 to 8:13 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi
+ /
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Yogini Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T235324Z
+DTEND:20270701T024240Z
+SUMMARY:Break the fast
+DESCRIPTION:Yogini Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Saturday\, July 
+ 3.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:Rath Yatra
+DESCRIPTION:The chariot festival of Jagannath.\nTimes for Chandigarh.\nht
+ tps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rath Yatra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:Devshayani Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, July 15\, 5:
+ 30 to 8:18 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devshayani Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T000005Z
+DTEND:20270715T024731Z
+SUMMARY:Break the fast
+DESCRIPTION:Devshayani Ekadashi\nTimes for Chandigarh.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:Guru Purnima
+DESCRIPTION:A day to thank your teachers.\nThe day of the full Moon.\nTim
+ es for Chandigarh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:Kamika Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, July 30\, 1:51
+  to 4:35 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Kamika Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T082110Z
+DTEND:20270730T110513Z
+SUMMARY:Break the fast
+DESCRIPTION:Kamika Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:Shravana Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, August 13\, 1:
+ 48 to 4:28 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shravana Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T081734Z
+DTEND:20270813T105731Z
+SUMMARY:Break the fast
+DESCRIPTION:Shravana Putrada Ekadashi\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:Raksha Bandhan and Purnima
+DESCRIPTION:Sisters tie a rakhi on the wrist of their brothers.\nPrayers 
+ 5:50 AM to 12:59 PM.\nThe day of the full Moon.\nPeople who fast do so
+  the day before\, on Monday\, August 16.\nTimes for Chandigarh.\nhttps:/
+ /easypanchang.com/raksha-bandhan/
+URL:https://easypanchang.com/raksha-bandhan/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Raksha Bandhan and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:Janmashtami
+DESCRIPTION:The birthday of Krishna\, celebrated at midnight.\nPrayers 12
+ :03 to 12:47 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/janma
+ shtami/
+URL:https://easypanchang.com/janmashtami/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Janmashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Aja Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, August 29\, 5:
+ 57 to 8:32 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Aja Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270829T002713Z
+DTEND:20270829T030148Z
+SUMMARY:Break the fast
+DESCRIPTION:Aja Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.com
+ /ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:Ganesh Chaturthi
+DESCRIPTION:The birthday of Ganesha. Ten days of celebration begin.\nPray
+ ers 11:06 AM to 12:26 PM.\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ganesh-chaturthi/
+URL:https://easypanchang.com/ganesh-chaturthi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Ganesh Chaturthi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Parsva Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, September 12\,
+  6:05 to 8:35 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Parsva Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T003510Z
+DTEND:20270912T030443Z
+SUMMARY:Break the fast
+DESCRIPTION:Parsva Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:Onam
+DESCRIPTION:The harvest festival of Kerala\, with flower carpets and a bi
+ g feast.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Onam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:Anant Chaturdashi
+DESCRIPTION:The statues of Ganesha are taken to the water.\nTimes for Cha
+ ndigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Anant Chaturdashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:Indira Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Monday\, September 27\,
+  6:14 to 8:38 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekad
+ ashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Indira Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T004341Z
+DTEND:20270927T030742Z
+SUMMARY:Break the fast
+DESCRIPTION:Indira Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.
+ com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:Mahalaya
+DESCRIPTION:The most important day to remember ancestors.\nTimes for Chan
+ digarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mahalaya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:Navratri begins and Amavasya
+DESCRIPTION:Nine nights for the goddess Durga.\nPrayers 8:06 to 10:14 AM
+ .\nThe day of the new Moon\, when families remember their ancestors.\nTh
+ e prayers for ancestors are the day before\, on Wednesday\, September 29
+ .\nTimes for Chandigarh.\nhttps://easypanchang.com/navratri/
+URL:https://easypanchang.com/navratri/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Navratri begins and Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Durga Ashtami
+DESCRIPTION:The 8th day of Navratri.\nTimes for Chandigarh.\nhttps://easy
+ panchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Durga Ashtami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:Maha Navami
+DESCRIPTION:The 9th day of Navratri.\nTimes for Chandigarh.\nhttps://easy
+ panchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Maha Navami
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:Dussehra
+DESCRIPTION:Good wins over evil. Figures of Ravana are burned.\nPrayers 2
+ :06 to 2:53 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-
+ today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dussehra
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:Papankusha Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 12\, 
+ 6:23 to 8:41 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Papankusha Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T005255Z
+DTEND:20271012T031126Z
+SUMMARY:Break the fast
+DESCRIPTION:Papankusha Ekadashi\nTimes for Chandigarh.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:Sharad Purnima
+DESCRIPTION:The harvest full Moon. Sweet rice is left out in the moonligh
+ t.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Sharad Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:Karwa Chauth
+DESCRIPTION:Married women fast from sunrise until they see the Moon.\nPra
+ yers 5:49 to 7:05 PM.\nThe Moon rises at 7:31 PM.\nTimes for Chandigar
+ h.\nhttps://easypanchang.com/karwa-chauth/
+URL:https://easypanchang.com/karwa-chauth/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karwa Chauth
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:Rama Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Tuesday\, October 26\, 
+ 1:13 to 3:27 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Rama Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T074326Z
+DTEND:20271026T095702Z
+SUMMARY:Break the fast
+DESCRIPTION:Rama Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang.co
+ m/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:Dhanteras
+DESCRIPTION:Prayers for wealth and health. Many people buy gold\, silver 
+ or something for the kitchen.\nPrayers 6:42 to 8:15 PM.\nTimes for Chan
+ digarh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dhanteras
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:Choti Diwali
+DESCRIPTION:The day before Diwali. The first lamps are lit.\nTimes for Ch
+ andigarh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Choti Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:Diwali
+DESCRIPTION:The festival of lights\, on the night of the new Moon.\nPraye
+ rs 6:34 to 7:06 PM.\nThe day of the new Moon\, when families remember t
+ heir ancestors.\nTimes for Chandigarh.\nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:Govardhan Puja
+DESCRIPTION:Krishna lifted a hill to protect the people of Braj. A mounta
+ in of food is offered.\nPrayers 3:25 to 5:37 PM.\nTimes for Chandigarh.
+ \nhttps://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Govardhan Puja
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:Bhai Dooj
+DESCRIPTION:A day for brothers and sisters.\nTimes for Chandigarh.\nhttps
+ ://easypanchang.com/diwali/
+URL:https://easypanchang.com/diwali/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Bhai Dooj
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:Chhath
+DESCRIPTION:People stand in the water and pray to the setting Sun.\nTimes
+  for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Chhath
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:Devutthana Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 11\
+ , 6:45 to 8:54 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Devutthana Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T011522Z
+DTEND:20271111T032353Z
+SUMMARY:Break the fast
+DESCRIPTION:Devutthana Ekadashi\nTimes for Chandigarh.\nhttps://easypanch
+ ang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:Dev Diwali
+DESCRIPTION:Lamps light up the steps to the river in Varanasi.\nTimes for
+  Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Dev Diwali
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:Guru Nanak Jayanti and Purnima
+DESCRIPTION:The birthday of Guru Nanak\, who founded Sikhism.\nThe day of
+  the full Moon.\nPeople who fast do so the day before\, on Saturday\, No
+ vember 13.\nTimes for Chandigarh.\nhttps://easypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Guru Nanak Jayanti and Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:Utpanna Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Thursday\, November 25\
+ , 6:57 to 9:02 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/eka
+ dashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Utpanna Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T012711Z
+DTEND:20271125T033208Z
+SUMMARY:Break the fast
+DESCRIPTION:Utpanna Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nThe prayers for ancestors are the day before\, on Saturday\, Novem
+ ber 27.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:Mokshada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 10\, 
+ 1:17 to 3:19 PM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Mokshada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T074636Z
+DTEND:20271210T094907Z
+SUMMARY:Break the fast
+DESCRIPTION:Mokshada Ekadashi\nTimes for Chandigarh.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:Karthigai Deepam
+DESCRIPTION:Lamps are lit in homes and temples across Tamil Nadu.\nTimes 
+ for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Karthigai Deepam
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nTimes for Chandigarh.\nhttps://eas
+ ypanchang.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:Saphala Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Friday\, December 24\, 
+ 7:17 to 9:19 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekada
+ shi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Saphala Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T014723Z
+DTEND:20271224T034918Z
+SUMMARY:Break the fast
+DESCRIPTION:Saphala Ekadashi\nTimes for Chandigarh.\nhttps://easypanchang
+ .com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:Pausha Putrada Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 9\, 7:
+ 21 to 9:25 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadash
+ i/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Pausha Putrada Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T015123Z
+DTEND:20280109T035444Z
+SUMMARY:Break the fast
+DESCRIPTION:Pausha Putrada Ekadashi\nTimes for Chandigarh.\nhttps://easyp
+ anchang.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280112-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:Purnima
+DESCRIPTION:The day of the full Moon.\nPeople who fast do so the day befo
+ re\, on Tuesday\, January 11.\nTimes for Chandigarh.\nhttps://easypancha
+ ng.com/purnima/
+URL:https://easypanchang.com/purnima/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Purnima
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:Lohri
+DESCRIPTION:A bonfire festival from Punjab with songs\, sesame sweets and
+  popcorn.\nTimes for Chandigarh.\nhttps://easypanchang.com/tithi-today/
+URL:https://easypanchang.com/tithi-today/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Lohri
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:Makar Sankranti and Pongal
+DESCRIPTION:A harvest festival. It follows the Sun and not the Moon\, so 
+ the date hardly moves.\nTimes for Chandigarh.\nhttps://easypanchang.com/
+ makar-sankranti/
+URL:https://easypanchang.com/makar-sankranti/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Makar Sankranti and Pongal
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:Shattila Ekadashi
+DESCRIPTION:A fast for Vishnu.\nBreak the fast on Sunday\, January 23\, 7
+ :19 to 9:25 AM.\nTimes for Chandigarh.\nhttps://easypanchang.com/ekadas
+ hi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Shattila Ekadashi
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T014904Z
+DTEND:20280123T035517Z
+SUMMARY:Break the fast
+DESCRIPTION:Shattila Ekadashi\nTimes for Chandigarh.\nhttps://easypanchan
+ g.com/ekadashi/
+URL:https://easypanchang.com/ekadashi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Break the fast
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-chandigarh-en@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:Amavasya
+DESCRIPTION:The day of the new Moon\, when families remember their ancest
+ ors.\nTimes for Chandigarh.\nhttps://easypanchang.com/amavasya/
+URL:https://easypanchang.com/amavasya/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Amavasya
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

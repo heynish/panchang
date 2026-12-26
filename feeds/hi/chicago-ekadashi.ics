@@ -1,0 +1,1123 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, एकादशी\, Chica
+ go
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Chicago के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261104-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 5 
+ नवंबर\, सुबह 6:28 से 8:30 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T122800Z
+DTEND:20261105T143022Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nChicago के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, सुबह 6:47 से 8:43 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T124728Z
+DTEND:20261121T144301Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 7:03 से 8:54 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T130242Z
+DTEND:20261205T145405Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nChicago के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 20 
+ दिसंबर\, दोपहर 2:06 से 2:33 तक।\nChicag
+ o के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261220T200532Z
+DTEND:20261220T203240Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 3 ज
+ नवरी\, दोपहर 12:51 से 2:41 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270103T185033Z
+DTEND:20270103T204118Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nChicago के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, सुबह 7:14 से 9:09 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T131339Z
+DTEND:20270119T150847Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 2 
+ फरवरी\, सुबह 7:02 से 9:03 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T130205Z
+DTEND:20270202T150303Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 17 
+ फरवरी\, दोपहर 1:09 से 3:18 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270217T190906Z
+DTEND:20270217T211735Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nChicago के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 4 
+ मार्च\, सुबह 6:21 से 8:38 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T122055Z
+DTEND:20270304T143735Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nChicago के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 6:56 से 9:21 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T115552Z
+DTEND:20270319T142100Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nChicago के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, सुबह 6:30 से 9:04 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T113017Z
+DTEND:20270403T140352Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nChicago के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 17 
+ अप्रैल\, सुबह 6:07 से 8:49 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T110728Z
+DTEND:20270417T134841Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nChicago के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 5:44 से 8:34 तक।\nChicago के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T104429Z
+DTEND:20270503T133349Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 5:29 से 5:59 तक।\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T102847Z
+DTEND:20270517T105831Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 1 
+ जून\, सुबह 5:18 से 8:18 तक।\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T101809Z
+DTEND:20270601T131820Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nChicago के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 5:15 से 8:17 तक।\nChicago के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T101500Z
+DTEND:20270615T131728Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 5:19 से 7:45 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T101919Z
+DTEND:20270701T124508Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 14 
+ जुलाई\, दोपहर 2:26 से शाम 5:25 तक।
+ \nChicago के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T192558Z
+DTEND:20270714T222519Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, सुबह 5:42 से 8:36 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T104222Z
+DTEND:20270730T133607Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, सुबह 5:57 से 8:44 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T105636Z
+DTEND:20270813T134400Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Chicago के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 28 
+ अगस्त\, सुबह 7:26 से 8:52 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T122603Z
+DTEND:20270828T135151Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nChicago के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:28 से 8:59 तक।\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T112733Z
+DTEND:20270912T135908Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270925-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 26 
+ सितंबर\, दोपहर 2:36 से शाम 4:17 तक
+ ।\nChicago के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270925-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270926T193610Z
+DTEND:20270926T211716Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 11 
+ अक्टूबर\, दोपहर 1:45 से शाम 4:00 त
+ क।\nChicago के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271011T184445Z
+DTEND:20271011T210014Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 7:16 से 9:23 तक।\nChica
+ go के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T121534Z
+DTEND:20271026T142303Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nChicago के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 10 
+ नवंबर\, सुबह 6:34 से 8:34 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T123351Z
+DTEND:20271110T143401Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 24 
+ नवंबर\, सुबह 6:51 से 8:45 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T125040Z
+DTEND:20271124T144514Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nChicago के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, सुबह 7:07 से 8:58 तक।\nChica
+ go के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T130702Z
+DTEND:20271210T145732Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nChicago के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 7:16 से 9:06 तक।\nChica
+ go के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T131603Z
+DTEND:20271224T150541Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nChicago के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280107-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 8 ज
+ नवरी\, दोपहर 1:42 से 2:45 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280107-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280108T194130Z
+DTEND:20280108T204456Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nChicago 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 22 
+ जनवरी\, सुबह 7:54 से 9:08 तक।\nChicago क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-eat-chicago-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T135419Z
+DTEND:20280122T150802Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nChicago के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

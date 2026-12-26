@@ -1,0 +1,2321 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, Frankfurt am Main
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Frankfurt am Main के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261104-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 5 
+ नवंबर\, दोपहर 1:06 से 3:01 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T120552Z
+DTEND:20261105T140036Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 5:14 से 6:53 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 5:0
+ 6 से 6:45 तक।\nइस दिन चाँद नहीं द
+ िखता। परिवार अपने पितरों क
+ ो याद करते हैं।\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/diwali-kab
+ -hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 2:57 से शाम 4:49 तक।\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nFrankfurt am 
+ Main के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nFrankfurt am Main के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, सुबह 7:48 से 9:33 तक।\nFrankfurt am
+  Main के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T064748Z
+DTEND:20261121T083302Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:देव दिवाली
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nFrankfurt am 
+ Main के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:गुरु नानक जयंती और कार्त
+ िगई दीपम और पूर्णिमा
+DESCRIPTION:गुरु नानक का जन्मदिन\, ज
+ िन्होंने सिख धर्म की स्थाप
+ ना की।\nतमिलनाडु में घरों और
+  मंदिरों में दीये जलाए जाते 
+ हैं।\nपूरे चाँद का दिन।\nFrankfurt a
+ m Main के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती और कार्
+ तिगई दीपम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 8:07 से 9:47 तक।\nFrankfurt am
+  Main के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T070724Z
+DTEND:20261205T084643Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nFrankfurt am Mai
+ n के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 8:22 से 9:58 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T072138Z
+DTEND:20261221T085818Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 8:24 से 10:02 तक।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T072354Z
+DTEND:20270104T090225Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nFrankfurt am Main के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nFrankfurt am Main के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nFrankfurt am Main के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/makar-sankranti-k
+ ab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, सुबह 8:33 से 10:00 तक।\nFrankfurt 
+ am Main के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T073300Z
+DTEND:20270119T085932Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 2 
+ फरवरी\, दोपहर 1:35 से 3:28 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T123526Z
+DTEND:20270202T142752Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:वसंत का आगमन। लोग पीले 
+ कपड़े पहनते हैं और माँ सरस्
+ वती की पूजा करते हैं।\nपूजा 
+ का समय सुबह 7:44 से दोपहर 12:40 तक
+ ।\nFrankfurt am Main के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/basant-panchami-kab-hai/
+URL:https://easypanchang.com/hi/basant-panchami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 7:31 से 9:34 तक।\nFrankfurt a
+ m Main के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T063104Z
+DTEND:20270218T083428Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:थाई पूसम और पूर्णिमा
+DESCRIPTION:भगवान मुरुगन का त्योहा
+ र।\nपूरे चाँद का दिन।\nFrankfurt am Main
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:थाई पूसम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 4 
+ मार्च\, दोपहर 1:44 से 3:58 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T124416Z
+DTEND:20270304T145758Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nFrankfurt am Main के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:भगवान शिव की महान रात। 
+ लोग व्रत रखते हैं और रात भर 
+ जागते हैं।\nपूजा का समय रात 1
+ 2:11 से 1:01 तक।\nFrankfurt am Main के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/mahashivratri-kab-hai
+ /
+URL:https://easypanchang.com/hi/mahashivratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 7 मार्च को 
+ है।\nFrankfurt am Main के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 6:31 से 8:56 तक।\nFrankfur
+ t am Main के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T053102Z
+DTEND:20270319T075603Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nFrankfurt am Main के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:होलिका दहन
+DESCRIPTION:होली से एक दिन पहले शाम 
+ को जलाई जाने वाली आग।\nपूजा 
+ का समय रात 8:57 से 10:02 तक।\nFrankfurt am Ma
+ in के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होलिका दहन
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होली
+DESCRIPTION:रंगों का त्योहार।\nपूरे
+  चाँद का दिन।\nFrankfurt am Main के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, सुबह 6:58 से 9:35 तक।\nFrankfurt am
+  Main के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T045820Z
+DTEND:20270403T073438Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nFrankfurt am Mai
+ n के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:उगादी और गुड़ी पड़वा और च
+ ैत्र नवरात्रि प्रारंभ
+DESCRIPTION:भारत के कई हिस्सों में 
+ नया साल।\nवसंत में माँ दुर्ग
+ ा की नौ रातें।\nपूजा का समय स
+ ुबह 6:50 से 11:15 तक।\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/navratri-k
+ ab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उगादी और गुड़ी पड़वा और
+  चैत्र नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:पुथांडु और बैसाखी और राम 
+ नवमी
+DESCRIPTION:तमिल नव वर्ष।\nपंजाब मे
+ ं नया साल और फसल का त्योहार।
+ \nभगवान राम का जन्मदिन।\nपूज
+ ा का समय दोपहर 12:04 से 2:48 तक।\nFrank
+ furt am Main के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ram-navami-kab-hai/
+URL:https://easypanchang.com/hi/ram-navami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पुथांडु और बैसाखी और रा
+ म नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:विषु
+DESCRIPTION:केरल में नया साल।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विषु
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 17 
+ अप्रैल\, दोपहर 2:49 से शाम 5:35 तक
+ ।\nFrankfurt am Main के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T124843Z
+DTEND:20270417T153520Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nFrankfurt am Main के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:हनुमान जयंती और पूर्णिम
+ ा
+DESCRIPTION:हनुमान जी का जन्मदिन।\n
+ पूरे चाँद का दिन।\nFrankfurt am Main के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:हनुमान जयंती और पूर्णि
+ मा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 5:58 से 8:56 तक।\nFrankfurt am Main के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T035826Z
+DTEND:20270503T065608Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, बुधवार\, 5 मई को है।\
+ nFrankfurt am Main के समय के अनुसार।\nhttps:
+ //easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270508-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:नई शुरुआत करने\, दान देन
+ े और सोना खरीदने का दिन।\nपू
+ जा का समय सुबह 8:13 से दोपहर 1:22 
+ तक।\nFrankfurt am Main के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 5:37 से 8:43 तक।\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T033642Z
+DTEND:20270517T064252Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:भगवान बुद्ध के जन्म और 
+ ज्ञान प्राप्ति का दिन।\nपूर
+ े चाँद का दिन।\nव्रत एक दिन प
+ हले\, बुधवार\, 19 मई को है।\nFrankfurt a
+ m Main के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 1 
+ जून\, दोपहर 3:00 से शाम 6:13 तक।\nFran
+ kfurt am Main के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T125952Z
+DTEND:20270601T161252Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nFrankfurt am Main के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 5:15 से 8:31 तक।\nFrankfurt am Main
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T031500Z
+DTEND:20270615T063120Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 5:20 से 8:35 तक।\nFrankfurt am
+  Main के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T031932Z
+DTEND:20270701T063518Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270703-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:रथ यात्रा
+DESCRIPTION:भगवान जगन्नाथ का रथ उत्
+ सव।\nFrankfurt am Main के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रथ यात्रा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 5:32 से 8:44 तक।\nFrankfurt a
+ m Main के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T033158Z
+DTEND:20270715T064333Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:गुरु पूर्णिमा
+DESCRIPTION:अपने गुरुओं को धन्यवाद 
+ देने का दिन।\nपूरे चाँद का द
+ िन।\nFrankfurt am Main के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, सुबह 7:00 से 8:55 तक।\nFrankfur
+ t am Main के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045944Z
+DTEND:20270730T065504Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 1 अगस्त को 
+ है।\nFrankfurt am Main के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, सुबह 6:11 से 9:07 तक।\nFrankfur
+ t am Main के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T041111Z
+DTEND:20270813T070635Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Frankfurt am Main के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:रक्षाबंधन और पूर्णिमा
+DESCRIPTION:बहनें अपने भाइयों की कल
+ ाई पर राखी बाँधती हैं।\nपूजा
+  का समय सुबह 6:17 से 9:29 तक।\nपूरे
+  चाँद का दिन।\nव्रत एक दिन पह
+ ले\, सोमवार\, 16 अगस्त को है।\nFrank
+ furt am Main के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/raksha-bandhan-kab-hai/
+URL:https://easypanchang.com/hi/raksha-bandhan-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:भगवान कृष्ण का जन्मदिन\
+ , जो आधी रात को मनाया जाता है
+ ।\nपूजा का समय रात 1:07 से 1:48 तक।
+ \nFrankfurt am Main के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/janmashtami-kab-hai/
+URL:https://easypanchang.com/hi/janmashtami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 28 
+ अगस्त\, दोपहर 2:49 से शाम 5:34 तक।
+ \nFrankfurt am Main के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T124833Z
+DTEND:20270828T153332Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:गणेश जी का जन्मदिन। दस 
+ दिन का उत्सव शुरू होता है।\n
+ पूजा का समय दोपहर 12:04 से 2:45 तक
+ ।\nFrankfurt am Main के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+URL:https://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:56 से 9:30 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T045602Z
+DTEND:20270912T073004Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nFrankfurt 
+ am Main के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:केरल का फसल का त्योहार\, 
+ फूलों की रंगोली और बड़े भोज 
+ के साथ।\nFrankfurt am Main के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:अनंत चतुर्दशी
+DESCRIPTION:इस दिन गणेश जी की मूर्त
+ ियों का विसर्जन होता है।\nFrankf
+ urt am Main के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अनंत चतुर्दशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 7:19 से 9:42 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T051838Z
+DTEND:20270927T074131Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:सर्वपितृ अमावस्या
+DESCRIPTION:पितरों को याद करने का स
+ बसे महत्वपूर्ण दिन।\nइस दिन 
+ चाँद नहीं दिखता। परिवार अप
+ ने पितरों को याद करते हैं।\nFr
+ ankfurt am Main के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सर्वपितृ अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:नवरात्रि प्रारंभ
+DESCRIPTION:माँ दुर्गा की नौ रातें।
+ \nपूजा का समय सुबह 7:23 से 9:06 तक।
+ \nFrankfurt am Main के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:दुर्गा अष्टमी
+DESCRIPTION:नवरात्रि का आठवाँ दिन।\
+ nFrankfurt am Main के समय के अनुसार।\nhttps:
+ //easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा अष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:महानवमी
+DESCRIPTION:नवरात्रि का नौवाँ दिन।\
+ nFrankfurt am Main के समय के अनुसार।\nhttps:
+ //easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महानवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:दशहरा
+DESCRIPTION:बुराई पर अच्छाई की जीत।
+  रावण के पुतले जलाए जाते हैं
+ ।\nपूजा का समय दोपहर 3:04 से 3:48 त
+ क।\nFrankfurt am Main के समय के अनुसार।\
+ nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 7:42 से 9:54 तक।\nFrank
+ furt am Main के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T054157Z
+DTEND:20271012T075343Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nFrankfurt am 
+ Main के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:शरद ऋतु का पूरा चाँद। ख
+ ीर को चाँदनी में रखा जाता है
+ ।\nFrankfurt am Main के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शरद पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:करवा चौथ
+DESCRIPTION:विवाहित महिलाएँ सूर्य
+ ोदय से चाँद दिखने तक व्रत रख
+ ती हैं।\nपूजा का समय शाम 6:29 स
+ े 7:49 तक।\nचंद्रोदय शाम 7:31 बजे
+ ।\nFrankfurt am Main के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/karwa-chauth-kab-hai/
+URL:https://easypanchang.com/hi/karwa-chauth-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:करवा चौथ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 8:05 से 10:06 तक।\nFran
+ kfurt am Main के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T060439Z
+DTEND:20271026T080620Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nFrankfurt am Main के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 6:53 से 7:20 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 6:4
+ 9 से रात 8:29 तक।\nFrankfurt am Main के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/diwali-kab-hai
+ /
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:गोवर्धन पूजा और अमावस्य
+ ा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय शा
+ म 4:08 से 6:08 तक।\nइस दिन चाँद नही
+ ं दिखता। परिवार अपने पितरो
+ ं को याद करते हैं।\nFrankfurt am Main के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/diw
+ ali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा और अमावस्
+ या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nFrankfurt am 
+ Main के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nFrankfurt am Main के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 10 
+ नवंबर\, दोपहर 1:05 से 2:56 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T120441Z
+DTEND:20271110T135621Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:देव दिवाली और गुरु नानक ज
+ यंती और पूर्णिमा
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nगुरु 
+ नानक का जन्मदिन\, जिन्होंने 
+ सिख धर्म की स्थापना की।\nपूर
+ े चाँद का दिन।\nFrankfurt am Main के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-h
+ ai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और गुरु नानक
+  जयंती और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 24 
+ नवंबर\, दोपहर 1:21 से 2:47 तक।\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T122127Z
+DTEND:20271124T134724Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nFrankfurt am Mai
+ n के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, सुबह 8:13 से 9:51 तक।\nFrank
+ furt am Main के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T071245Z
+DTEND:20271210T085046Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nFrankfurt am Main 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271211-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:कार्तिगई दीपम
+DESCRIPTION:तमिलनाडु में घरों और मं
+ दिरों में दीये जलाए जाते है
+ ं।\nFrankfurt am Main के समय के अनुसार।\
+ nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कार्तिगई दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 8:23 से 10:00 तक।\nFran
+ kfurt am Main के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T072252Z
+DTEND:20271224T085936Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nFrankfurt am Main के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 8:22 से 10:02 तक।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T072219Z
+DTEND:20280109T090219Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nFrankfurt
+  am Main के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280111-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nFrankfurt am M
+ ain के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nFrankfurt am Main के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nFrankfurt am Main के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/makar-sankranti-k
+ ab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 8:11 से 9:54 तक।\nFrankfurt am
+  Main के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T071119Z
+DTEND:20280123T085339Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nFrankfurt am Main क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-frankfurt-am-main-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nFrankfurt am Main के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

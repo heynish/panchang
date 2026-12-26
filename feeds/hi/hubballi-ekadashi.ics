@@ -1,0 +1,1126 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, एकादशी\, Hubba
+ lli
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Hubballi के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  6 नवंबर\, सुबह 6:27 से 8:46 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T005726Z
+DTEND:20261106T031539Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nHubballi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, दोपहर 1:23 से 3:40 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T075323Z
+DTEND:20261121T100945Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 6:42 से 8:57 तक।\nHubballi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T011200Z
+DTEND:20261205T032710Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nHubballi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 6:51 से 9:05 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T012050Z
+DTEND:20261221T033528Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 6:57 से 9:12 तक।\nHubballi के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T012645Z
+DTEND:20270104T034145Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nHubballi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, दोपहर 1:48 से शाम 4:04 तक
+ ।\nHubballi के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T081810Z
+DTEND:20270119T103420Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 3 फ
+ रवरी\, सुबह 6:58 से 9:16 तक।\nHubballi के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T012821Z
+DTEND:20270203T034619Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 6:53 से 9:13 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T012258Z
+DTEND:20270218T034310Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nHubballi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  5 मार्च\, सुबह 6:44 से 9:07 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T011426Z
+DTEND:20270305T033706Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nHubballi के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 7:13 से 9:00 तक।\nHubballi
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014306Z
+DTEND:20270319T032950Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nHubballi के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, दोपहर 1:47 से शाम 4:14 तक।
+ \nHubballi के समय के अनुसार।\nhttps://easypa
+ nchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T081648Z
+DTEND:20270403T104428Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nHubballi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 18 
+ अप्रैल\, सुबह 6:14 से 7:42 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270418T004335Z
+DTEND:20270418T021223Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nHubballi के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 6:05 से 8:38 तक।\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T003518Z
+DTEND:20270503T030746Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 6:00 से 8:35 तक।\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T003013Z
+DTEND:20270517T030430Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 2 ज
+ ून\, सुबह 5:58 से 8:29 तक।\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270602T002759Z
+DTEND:20270602T025908Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nHubballi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 8:14 से 8:35 तक।\nHubballi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T024417Z
+DTEND:20270615T030519Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 6:03 से 8:39 तक।\nHubballi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T003231Z
+DTEND:20270701T030849Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 6:07 से 8:42 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T003645Z
+DTEND:20270715T031212Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, दोपहर 1:53 से शाम 4:27 त
+ क।\nHubballi के समय के अनुसार।\nhttps://
+ easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T082248Z
+DTEND:20270730T105642Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, दोपहर 1:50 से शाम 4:22 त
+ क।\nHubballi के समय के अनुसार।\nhttps://
+ easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T082020Z
+DTEND:20270813T105221Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Hubballi के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 29 
+ अगस्त\, सुबह 6:17 से 8:46 तक।\nHubballi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270829T004635Z
+DTEND:20270829T031607Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nHubballi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:18 से 8:45 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T004746Z
+DTEND:20270912T031458Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 6:19 से 8:44 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T004850Z
+DTEND:20270927T031330Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 6:21 से 8:43 तक।\nHubba
+ lli के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T005038Z
+DTEND:20271012T031245Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nHubballi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, दोपहर 1:23 से 3:43 तक।\nHu
+ bballi के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T075318Z
+DTEND:20271026T101311Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nHubballi के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 11
+  नवंबर\, सुबह 6:29 से 8:47 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T005923Z
+DTEND:20271111T031658Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 25
+  नवंबर\, सुबह 6:36 से 8:52 तक।\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T010616Z
+DTEND:20271125T032215Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nHubballi के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, दोपहर 1:29 से 3:44 तक।\nHu
+ bballi के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T075927Z
+DTEND:20271210T101421Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nHubballi के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 6:52 से 9:07 तक।\nHubba
+ lli के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T012210Z
+DTEND:20271224T033649Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nHubballi के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 6:58 से 9:13 तक।\nHubballi के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T012808Z
+DTEND:20280109T034324Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nHubballi 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 7:00 से 9:16 तक।\nHubballi क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-hubballi-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T012945Z
+DTEND:20280123T034619Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nHubballi के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

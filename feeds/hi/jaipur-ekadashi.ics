@@ -1,0 +1,1130 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, एकादशी\, ज
+ यपुर
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, जयपुर के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  6 नवंबर\, सुबह 6:40 से 8:52 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T010951Z
+DTEND:20261106T032202Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nजयपुर के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, दोपहर 1:17 से 3:26 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T074652Z
+DTEND:20261121T095532Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 7:01 से 9:08 तक।\nजयपु
+ र के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T013118Z
+DTEND:20261205T033742Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nजयपुर 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 7:11 से 9:17 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T014122Z
+DTEND:20261221T034645Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 7:17 से 9:23 तक।\nजयपुर
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T014631Z
+DTEND:20270104T035234Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nजयपुर के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, दोपहर 1:42 से 3:50 तक।\nजय
+ पुर के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T081140Z
+DTEND:20270119T101956Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 3 फ
+ रवरी\, सुबह 7:12 से 9:23 तक।\nजयपुर
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T014130Z
+DTEND:20270203T035311Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 7:01 से 9:17 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T013114Z
+DTEND:20270218T034707Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nजयपुर के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  5 मार्च\, सुबह 6:47 से 9:08 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T011721Z
+DTEND:20270305T033751Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nजयपुर के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 7:13 से 8:57 तक।\nजय
+ पुर के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014313Z
+DTEND:20270319T032729Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nजयपुर के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, दोपहर 1:45 से शाम 4:15 तक।
+ \nजयपुर के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T081519Z
+DTEND:20270403T104504Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nजयपुर 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 18 
+ अप्रैल\, सुबह 6:01 से 7:42 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270418T003033Z
+DTEND:20270418T021229Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nजयपुर के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 5:47 से 8:26 तक।\nजयपुर के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T001724Z
+DTEND:20270503T025601Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 5:38 से 8:20 तक।\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T000825Z
+DTEND:20270517T025025Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 2 ज
+ ून\, सुबह 5:33 से 8:18 तक।\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270602T000258Z
+DTEND:20270602T024744Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nजयपुर के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 8:14 से 8:18 तक।\nजयपुर 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T024410Z
+DTEND:20270615T024828Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 5:36 से 8:22 तक।\nजयपु
+ र के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T000621Z
+DTEND:20270701T025203Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 5:42 से 8:26 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T001221Z
+DTEND:20270715T025629Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, दोपहर 1:54 से शाम 4:35 त
+ क।\nजयपुर के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T082348Z
+DTEND:20270730T110504Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, दोपहर 1:51 से शाम 4:28 त
+ क।\nजयपुर के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T082031Z
+DTEND:20270813T105818Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ जयपुर के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 29 
+ अगस्त\, सुबह 6:05 से 8:38 तक।\nजयपु
+ र के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270829T003442Z
+DTEND:20270829T030754Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nजयपुर के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:11 से 8:40 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T004049Z
+DTEND:20270912T030943Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 6:17 से 8:42 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T004719Z
+DTEND:20270927T031130Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 6:25 से 8:44 तक।\nज
+ यपुर के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T005432Z
+DTEND:20271012T031401Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nजयपु
+ र के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 8:48 से 8:48 तक।\nज
+ यपुर के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T031742Z
+DTEND:20271026T031744Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nजयपुर के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 11
+  नवंबर\, सुबह 6:43 से 8:54 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T011314Z
+DTEND:20271111T032412Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 25
+  नवंबर\, सुबह 6:54 से 9:02 तक।\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T012342Z
+DTEND:20271125T033138Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nजयपुर 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, दोपहर 1:22 से 3:28 तक।\n
+ जयपुर के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T075218Z
+DTEND:20271210T095812Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nजयपुर क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 7:13 से 9:18 तक।\nज
+ यपुर के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T014242Z
+DTEND:20271224T034805Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nजयपुर के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 7:17 से 9:24 तक।\nजयपुर
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T014715Z
+DTEND:20280109T035351Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nजयप
+ ुर के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 7:16 से 9:25 तक।\nजयपु
+ र के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-jaipur-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T014601Z
+DTEND:20280123T035503Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nजयपुर के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+END:VCALENDAR

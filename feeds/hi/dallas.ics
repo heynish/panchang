@@ -1,0 +1,2314 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, Dallas
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Dallas के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261104-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 5 
+ नवंबर\, सुबह 6:49 से 8:57 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T124833Z
+DTEND:20261105T145723Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nDallas के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 6:00 से 7:53 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:छोटी दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\nDa
+ llas के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:दिवाली
+DESCRIPTION:दीयों का त्योहार\, अमाव
+ स्या की रात को।\nपूजा का समय 
+ शाम 5:51 से 7:45 तक।\nइस दिन चाँद न
+ हीं दिखता। परिवार अपने पित
+ रों को याद करते हैं।\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/diwali-
+ kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 3:22 से शाम 5:30 तक।\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/diwali-kab
+ -hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nDallas के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/diw
+ ali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nDallas के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, सुबह 7:03 से 9:07 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T130256Z
+DTEND:20261121T150658Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:देव दिवाली और कार्तिगई द
+ ीपम
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nतमिल
+ नाडु में घरों और मंदिरों मे
+ ं दीये जलाए जाते हैं।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/aaj-
+ ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और कार्तिगई 
+ दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:गुरु नानक जयंती और पूर्ण
+ िमा
+DESCRIPTION:गुरु नानक का जन्मदिन\, ज
+ िन्होंने सिख धर्म की स्थाप
+ ना की।\nपूरे चाँद का दिन।\nव्
+ रत एक दिन पहले\, सोमवार\, 23 नवं
+ बर को है।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती और पूर्
+ णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 7:15 से 9:16 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T131459Z
+DTEND:20261205T151608Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 20 
+ दिसंबर\, दोपहर 2:05 से 3:25 तक।\nDallas
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261219-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261220T200520Z
+DTEND:20261220T212446Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 3 ज
+ नवरी\, दोपहर 1:32 से 3:33 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270102-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270103T193208Z
+DTEND:20270103T213251Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, बुधवार\, 6 जनवरी को 
+ है।\nDallas के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nDallas के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nDallas के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, सुबह 7:29 से 9:32 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T132841Z
+DTEND:20270119T153226Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270121-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 2 
+ फरवरी\, सुबह 7:21 से 9:29 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T132126Z
+DTEND:20270202T152918Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, शुक्रवार\, 5 फरवरी 
+ को है।\nDallas के समय के अनुसार।\n
+ https://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:वसंत का आगमन। लोग पीले 
+ कपड़े पहनते हैं और माँ सरस्
+ वती की पूजा करते हैं।\nपूजा 
+ का समय सुबह 7:14 से दोपहर 12:42 तक
+ ।\nDallas के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/basant-panchami-kab-hai/
+URL:https://easypanchang.com/hi/basant-panchami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270217
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 17 
+ फरवरी\, दोपहर 1:48 से शाम 4:01 तक।
+ \nDallas के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270216-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270217T194800Z
+DTEND:20270217T220111Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nDallas के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:थाई पूसम और पूर्णिमा
+DESCRIPTION:भगवान मुरुगन का त्योहा
+ र।\nपूरे चाँद का दिन।\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/purnima
+ -kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:थाई पूसम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 4 
+ मार्च\, सुबह 6:52 से 9:11 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T125132Z
+DTEND:20270304T151034Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nDallas के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:भगवान शिव की महान रात। 
+ लोग व्रत रखते हैं और रात भर 
+ जागते हैं।\nपूजा का समय रात 1
+ 2:13 से 1:03 तक।\nDallas के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/mahashivratri-kab-hai/
+URL:https://easypanchang.com/hi/mahashivratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270307-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 7:32 से 9:58 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T123226Z
+DTEND:20270319T145733Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nDallas के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:होलिका दहन और पूर्णिमा
+DESCRIPTION:होली से एक दिन पहले शाम 
+ को जलाई जाने वाली आग।\nपूजा 
+ का समय शाम 7:39 से रात 10:01 तक।\nप
+ ूरे चाँद का दिन।\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होलिका दहन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होली
+DESCRIPTION:रंगों का त्योहार।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, सुबह 7:13 से 9:44 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T121247Z
+DTEND:20270403T144358Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:उगादी और गुड़ी पड़वा और च
+ ैत्र नवरात्रि प्रारंभ
+DESCRIPTION:भारत के कई हिस्सों में 
+ नया साल।\nवसंत में माँ दुर्ग
+ ा की नौ रातें।\nपूजा का समय स
+ ुबह 7:08 से 11:22 तक।\nDallas के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उगादी और गुड़ी पड़वा और
+  चैत्र नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:पुथांडु और बैसाखी और विष
+ ु और राम नवमी
+DESCRIPTION:तमिल नव वर्ष।\nपंजाब मे
+ ं नया साल और फसल का त्योहार।
+ \nकेरल में नया साल।\nभगवान रा
+ म का जन्मदिन।\nपूजा का समय द
+ ोपहर 12:10 से 2:46 तक।\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ram-navami-kab-ha
+ i/
+URL:https://easypanchang.com/hi/ram-navami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पुथांडु और बैसाखी और वि
+ षु और राम नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 17 
+ अप्रैल\, सुबह 6:55 से 9:32 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T115523Z
+DTEND:20270417T143203Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nDallas के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:हनुमान जयंती और पूर्णिम
+ ा
+DESCRIPTION:हनुमान जी का जन्मदिन।\n
+ पूरे चाँद का दिन।\nDallas के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-ha
+ i/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:हनुमान जयंती और पूर्णि
+ मा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 6:38 से 9:21 तक।\nDallas के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T113816Z
+DTEND:20270503T142042Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270505-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270508-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:नई शुरुआत करने\, दान देन
+ े और सोना खरीदने का दिन।\nपू
+ जा का समय सुबह 6:34 से दोपहर 1:24 
+ तक।\nDallas के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270515-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 16 
+ मई\, दोपहर 2:47 से शाम 5:33 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270515-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T194701Z
+DTEND:20270516T223327Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270519-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270519
+DTEND;VALUE=DATE:20270520
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:भगवान बुद्ध के जन्म और 
+ ज्ञान प्राप्ति का दिन।\nपूर
+ े चाँद का दिन।\nDallas के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 1 
+ जून\, सुबह 6:20 से 9:10 तक।\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T112007Z
+DTEND:20270601T141009Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, गुरुवार\, 3 जून को ह
+ ै।\nDallas के समय के अनुसार।\nhttps://ea
+ sypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 6:19 से 9:10 तक।\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T111847Z
+DTEND:20270615T141023Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 6:23 से 7:45 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T112250Z
+DTEND:20270701T124504Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270703-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:रथ यात्रा
+DESCRIPTION:भगवान जगन्नाथ का रथ उत्
+ सव।\nDallas के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रथ यात्रा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270713
+DTEND;VALUE=DATE:20270714
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 14 
+ जुलाई\, सुबह 9:03 से 9:19 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270713-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T140301Z
+DTEND:20270714T141851Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:गुरु पूर्णिमा
+DESCRIPTION:अपने गुरुओं को धन्यवाद 
+ देने का दिन।\nपूरे चाँद का द
+ िन।\nव्रत एक दिन पहले\, शनिवा
+ र\, 17 जुलाई को है।\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, सुबह 6:40 से 9:25 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T113941Z
+DTEND:20270730T142512Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270801-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270802
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, सुबह 6:49 से 9:30 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T114915Z
+DTEND:20270813T143018Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Dallas के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:रक्षाबंधन और पूर्णिमा
+DESCRIPTION:बहनें अपने भाइयों की कल
+ ाई पर राखी बाँधती हैं।\nपूरे
+  चाँद का दिन।\nDallas के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/raksha-bandhan-kab-hai/
+URL:https://easypanchang.com/hi/raksha-bandhan-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:भगवान कृष्ण का जन्मदिन\
+ , जो आधी रात को मनाया जाता है
+ ।\nपूजा का समय रात 1:07 से 1:51 तक।
+ \nDallas के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/janmashtami-kab-hai/
+URL:https://easypanchang.com/hi/janmashtami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 28 
+ अगस्त\, सुबह 7:26 से 9:35 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T122601Z
+DTEND:20270828T143449Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nDallas के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, सोमवार\, 30 अगस्त को 
+ है।\nDallas के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:गणेश जी का जन्मदिन। दस 
+ दिन का उत्सव शुरू होता है।\n
+ पूजा का समय दोपहर 12:10 से 2:43 तक
+ ।\nDallas के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/ganesh-chaturthi-kab-hai/
+URL:https://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 7:09 से 9:39 तक।\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T120854Z
+DTEND:20270912T143838Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:केरल का फसल का त्योहार\, 
+ फूलों की रंगोली और बड़े भोज 
+ के साथ।\nDallas के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:अनंत चतुर्दशी
+DESCRIPTION:इस दिन गणेश जी की मूर्त
+ ियों का विसर्जन होता है।\nDallas
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अनंत चतुर्दशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270925-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 26 
+ सितंबर\, दोपहर 2:36 से शाम 4:54 तक
+ ।\nDallas के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270925-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270926T193622Z
+DTEND:20270926T215429Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:सर्वपितृ अमावस्या
+DESCRIPTION:पितरों को याद करने का स
+ बसे महत्वपूर्ण दिन।\nइस दिन 
+ चाँद नहीं दिखता। परिवार अप
+ ने पितरों को याद करते हैं।\nDa
+ llas के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सर्वपितृ अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:नवरात्रि प्रारंभ
+DESCRIPTION:माँ दुर्गा की नौ रातें।
+ \nपूजा का समय सुबह 7:21 से 8:46 तक।
+ \nDallas के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:दुर्गा अष्टमी
+DESCRIPTION:नवरात्रि का आठवाँ दिन।\
+ nDallas के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा अष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:महानवमी
+DESCRIPTION:नवरात्रि का नौवाँ दिन।\
+ nDallas के समय के अनुसार।\nhttps://easypanch
+ ang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महानवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:दशहरा
+DESCRIPTION:बुराई पर अच्छाई की जीत।
+  रावण के पुतले जलाए जाते हैं
+ ।\nपूजा का समय दोपहर 3:10 से 3:56 त
+ क।\nDallas के समय के अनुसार।\nhttps://ea
+ sypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 11 
+ अक्टूबर\, दोपहर 2:23 से शाम 4:41 त
+ क।\nDallas के समय के अनुसार।\nhttps://ea
+ sypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271010-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271011T192248Z
+DTEND:20271011T214058Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nDallas के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:शरद ऋतु का पूरा चाँद। ख
+ ीर को चाँदनी में रखा जाता है
+ ।\nDallas के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शरद पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, गुरुवार\, 14 अक्ट
+ ूबर को है।\nDallas के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:करवा चौथ
+DESCRIPTION:विवाहित महिलाएँ सूर्य
+ ोदय से चाँद दिखने तक व्रत रख
+ ती हैं।\nपूजा का समय शाम 6:51 स
+ े रात 8:07 तक।\nचंद्रोदय रात 8:54 
+ बजे।\nDallas के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/karwa-chauth-kab-hai/
+URL:https://easypanchang.com/hi/karwa-chauth-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:करवा चौथ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 7:40 से 9:52 तक।\nDalla
+ s के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T123951Z
+DTEND:20271026T145218Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nDallas के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 7:44 से रात 9:18 तक।
+ \nDallas के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 7:3
+ 6 से रात 9:17 तक।\nDallas के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:गोवर्धन पूजा और अमावस्य
+ ा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय शा
+ म 4:28 से 6:39 तक।\nइस दिन चाँद नही
+ ं दिखता। परिवार अपने पितरो
+ ं को याद करते हैं।\nपितरों क
+ ी पूजा एक दिन पहले\, गुरुवार\,
+  28 अक्टूबर को है।\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा और अमावस्
+ या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nDallas के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/diw
+ ali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nDallas के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 10 
+ नवंबर\, सुबह 6:53 से 9:00 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T125247Z
+DTEND:20271110T150003Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:देव दिवाली और गुरु नानक ज
+ यंती और पूर्णिमा
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nगुरु 
+ नानक का जन्मदिन\, जिन्होंने 
+ सिख धर्म की स्थापना की।\nपूर
+ े चाँद का दिन।\nDallas के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और गुरु नानक
+  जयंती और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 24 
+ नवंबर\, सुबह 7:05 से 9:09 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T130523Z
+DTEND:20271124T150844Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, सुबह 7:19 से 9:19 तक।\nDalla
+ s के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T131838Z
+DTEND:20271210T151910Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nDallas के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271211-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:कार्तिगई दीपम
+DESCRIPTION:तमिलनाडु में घरों और मं
+ दिरों में दीये जलाए जाते है
+ ं।\nDallas के समय के अनुसार।\nhttps://ea
+ sypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कार्तिगई दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, रविवार\, 12 दिसंब
+ र को है।\nDallas के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 7:27 से 9:27 तक।\nDalla
+ s के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T132657Z
+DTEND:20271224T152653Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nDallas के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 26 दिसंबर क
+ ो है।\nDallas के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280107-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280107
+DTEND;VALUE=DATE:20280108
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 8 ज
+ नवरी\, दोपहर 1:41 से 3:36 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280107-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280108T194117Z
+DTEND:20280108T213601Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nDallas 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280111-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nDallas के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/purn
+ ima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280113-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280113
+DTEND;VALUE=DATE:20280114
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nDallas के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nDallas के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 22 
+ जनवरी\, सुबह 7:54 से 9:32 तक।\nDallas क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-eat-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T135426Z
+DTEND:20280122T153209Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nDallas के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280125-dallas-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280125
+DTEND;VALUE=DATE:20280126
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nDallas के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

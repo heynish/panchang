@@ -1,0 +1,2350 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, पटना
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, पटना के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  6 नवंबर\, सुबह 6:01 से 8:14 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261106T003035Z
+DTEND:20261106T024331Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nपटना के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 5:37 से 7:34 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 5:2
+ 9 से 7:26 तक।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 8 नवंबर को 
+ है।\nपटना के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nपटना के समय के अनुसार।
+ \nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, दोपहर 12:40 से 2:50 तक।\nपट
+ ना के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T070957Z
+DTEND:20261121T091935Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:देव दिवाली और गुरु नानक ज
+ यंती और कार्तिगई दीपम और पू
+ र्णिमा
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nगुरु 
+ नानक का जन्मदिन\, जिन्होंने 
+ सिख धर्म की स्थापना की।\nतमि
+ लनाडु में घरों और मंदिरों म
+ ें दीये जलाए जाते हैं।\nपूरे
+  चाँद का दिन।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और गुरु नानक
+  जयंती और कार्तिगई दीपम और प
+ ूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 6:21 से 8:29 तक।\nपटना
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T005111Z
+DTEND:20261205T025840Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 6:31 से 8:38 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T010106Z
+DTEND:20261221T030737Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, बुधवार\, 23 दिसंब
+ र को है।\nपटना के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 6:36 से 8:44 तक।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T010621Z
+DTEND:20270104T031330Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nपटना के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-h
+ ai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, दोपहर 1:05 से 3:14 तक।\nपट
+ ना के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T073444Z
+DTEND:20270119T094359Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 3 फ
+ रवरी\, सुबह 6:32 से 8:45 तक।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270203T010210Z
+DTEND:20270203T031438Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:वसंत का आगमन। लोग पीले 
+ कपड़े पहनते हैं और माँ सरस्
+ वती की पूजा करते हैं।\nपूजा 
+ का समय सुबह 6:28 से दोपहर 12:04 तक
+ ।\nपटना के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/basant-panchami-kab-hai/
+URL:https://easypanchang.com/hi/basant-panchami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 6:23 से 8:39 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T005231Z
+DTEND:20270218T030856Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nपटना के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:थाई पूसम और पूर्णिमा
+DESCRIPTION:भगवान मुरुगन का त्योहा
+ र।\nपूरे चाँद का दिन।\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:थाई पूसम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  5 मार्च\, सुबह 6:09 से 8:30 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270305T003918Z
+DTEND:20270305T030004Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nपटना के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:भगवान शिव की महान रात। 
+ लोग व्रत रखते हैं और रात भर 
+ जागते हैं।\nपूजा का समय रात 1
+ 1:36 से 12:25 तक।\nपटना के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/mahashivratri-kab-hai/
+URL:https://easypanchang.com/hi/mahashivratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 7:13 से 8:20 तक।\nपट
+ ना के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T014309Z
+DTEND:20270319T025005Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nपटना के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:होलिका दहन
+DESCRIPTION:होली से एक दिन पहले शाम 
+ को जलाई जाने वाली आग।\nपूजा 
+ का समय शाम 6:22 से रात 8:23 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होलिका दहन
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होली
+DESCRIPTION:रंगों का त्योहार।\nपूरे
+  चाँद का दिन।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, दोपहर 1:08 से 3:37 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T073747Z
+DTEND:20270403T100716Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:उगादी और गुड़ी पड़वा और च
+ ैत्र नवरात्रि प्रारंभ
+DESCRIPTION:भारत के कई हिस्सों में 
+ नया साल।\nवसंत में माँ दुर्ग
+ ा की नौ रातें।\nपूजा का समय स
+ ुबह 5:35 से 7:26 तक।\nपटना के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उगादी और गुड़ी पड़वा और
+  चैत्र नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:पुथांडु और बैसाखी
+DESCRIPTION:तमिल नव वर्ष।\nपंजाब मे
+ ं नया साल और फसल का त्योहार।
+ \nपटना के समय के अनुसार।\nhttps://ea
+ sypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पुथांडु और बैसाखी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:विषु और राम नवमी
+DESCRIPTION:केरल में नया साल।\nभगवा
+ न राम का जन्मदिन।\nपूजा का स
+ मय सुबह 10:33 से दोपहर 1:06 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ram-navami-kab-hai/
+URL:https://easypanchang.com/hi/ram-navami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विषु और राम नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 18 
+ अप्रैल\, सुबह 5:24 से 7:43 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T235429Z
+DTEND:20270418T021230Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nपटना के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:हनुमान जयंती और पूर्णिम
+ ा
+DESCRIPTION:हनुमान जी का जन्मदिन।\n
+ पूरे चाँद का दिन।\nपटना के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/purnima
+ -kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:हनुमान जयंती और पूर्णि
+ मा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 5:12 से 7:50 तक।\nपटना के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270502T234156Z
+DTEND:20270503T021947Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:नई शुरुआत करने\, दान देन
+ े और सोना खरीदने का दिन।\nपू
+ जा का समय सुबह 5:08 से 9:04 तक।\nपट
+ ना के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 5:03 से 7:44 तक।\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T233326Z
+DTEND:20270517T021427Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:भगवान बुद्ध के जन्म और 
+ ज्ञान प्राप्ति का दिन।\nपूर
+ े चाँद का दिन।\nपटना के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 2 ज
+ ून\, सुबह 4:58 से 7:42 तक।\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T232823Z
+DTEND:20270602T021201Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nपटना के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, दोपहर 1:12 से 3:57 तक।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T074215Z
+DTEND:20270615T102658Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 5:02 से 7:46 तक।\nपटना
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T233153Z
+DTEND:20270701T021625Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, शनिवार\, 3 जुलाई को 
+ है।\nपटना के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:रथ यात्रा
+DESCRIPTION:भगवान जगन्नाथ का रथ उत्
+ सव।\nपटना के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रथ यात्रा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 5:08 से 7:51 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T233740Z
+DTEND:20270715T022043Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:गुरु पूर्णिमा
+DESCRIPTION:अपने गुरुओं को धन्यवाद 
+ देने का दिन।\nपूरे चाँद का द
+ िन।\nपटना के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, दोपहर 1:16 से 3:56 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T074558Z
+DTEND:20270730T102619Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, दोपहर 1:13 से 3:50 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T074247Z
+DTEND:20270813T101951Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ पटना के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:रक्षाबंधन और पूर्णिमा
+DESCRIPTION:बहनें अपने भाइयों की कल
+ ाई पर राखी बाँधती हैं।\nपूजा
+  का समय सुबह 5:23 से दोपहर 12:59 त
+ क।\nपूरे चाँद का दिन।\nव्रत ए
+ क दिन पहले\, सोमवार\, 16 अगस्त क
+ ो है।\nपटना के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/raksha-bandhan-kab-hai/
+URL:https://easypanchang.com/hi/raksha-bandhan-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:भगवान कृष्ण का जन्मदिन\
+ , जो आधी रात को मनाया जाता है
+ ।\nपूजा का समय रात 11:29 से 12:14 तक
+ ।\nपटना के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/janmashtami-kab-hai/
+URL:https://easypanchang.com/hi/janmashtami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 29 
+ अगस्त\, सुबह 5:28 से 8:01 तक।\nपटना
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T235827Z
+DTEND:20270829T023112Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nपटना के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:गणेश जी का जन्मदिन। दस 
+ दिन का उत्सव शुरू होता है।\n
+ पूजा का समय सुबह 10:33 से दोपहर
+  12:26 तक।\nपटना के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+URL:https://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 5:34 से 8:03 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T000358Z
+DTEND:20270912T023239Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:केरल का फसल का त्योहार\, 
+ फूलों की रंगोली और बड़े भोज 
+ के साथ।\nपटना के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:अनंत चतुर्दशी
+DESCRIPTION:इस दिन गणेश जी की मूर्त
+ ियों का विसर्जन होता है।\nपट
+ ना के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अनंत चतुर्दशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 5:40 से 8:04 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T000947Z
+DTEND:20270927T023402Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:सर्वपितृ अमावस्या
+DESCRIPTION:पितरों को याद करने का स
+ बसे महत्वपूर्ण दिन।\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सर्वपितृ अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:नवरात्रि प्रारंभ और अमा
+ वस्या
+DESCRIPTION:माँ दुर्गा की नौ रातें।
+ \nपूजा का समय सुबह 8:06 से 9:40 तक।
+ \nइस दिन चाँद नहीं दिखता। पर
+ िवार अपने पितरों को याद करत
+ े हैं।\nपितरों की पूजा एक दि
+ न पहले\, बुधवार\, 29 सितंबर को ह
+ ै।\nपटना के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नवरात्रि प्रारंभ और अम
+ ावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:दुर्गा अष्टमी
+DESCRIPTION:नवरात्रि का आठवाँ दिन।\
+ nपटना के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा अष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:महानवमी
+DESCRIPTION:नवरात्रि का नौवाँ दिन।\
+ nपटना के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महानवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:दशहरा
+DESCRIPTION:बुराई पर अच्छाई की जीत।
+  रावण के पुतले जलाए जाते हैं
+ ।\nपूजा का समय दोपहर 1:34 से 2:21 त
+ क।\nपटना के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 5:46 से 8:06 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T001620Z
+DTEND:20271012T023609Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:शरद ऋतु का पूरा चाँद। ख
+ ीर को चाँदनी में रखा जाता है
+ ।\nपटना के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शरद पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:करवा चौथ
+DESCRIPTION:विवाहित महिलाएँ सूर्य
+ ोदय से चाँद दिखने तक व्रत रख
+ ती हैं।\nपूजा का समय शाम 5:20 स
+ े 6:35 तक।\nचंद्रोदय शाम 7:09 बजे
+ ।\nपटना के समय के अनुसार।\nhttps:/
+ /easypanchang.com/hi/karwa-chauth-kab-hai/
+URL:https://easypanchang.com/hi/karwa-chauth-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:करवा चौथ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, दोपहर 12:41 से 2:57 तक।\n
+ पटना के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T071113Z
+DTEND:20271026T092705Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nपटना के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 6:17 से 7:45 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:छोटी दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ पटना के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:दिवाली
+DESCRIPTION:दीयों का त्योहार\, अमाव
+ स्या की रात को।\nपूजा का समय 
+ शाम 6:10 से 7:06 तक।\nइस दिन चाँद न
+ हीं दिखता। परिवार अपने पित
+ रों को याद करते हैं।\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 2:55 से शाम 5:10 तक।\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/diwa
+ li-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nपटना के समय के अनुसार।
+ \nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 11
+  नवंबर\, सुबह 6:04 से 8:16 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271111T003348Z
+DTEND:20271111T024535Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:देव दिवाली
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:गुरु नानक जयंती और पूर्ण
+ िमा
+DESCRIPTION:गुरु नानक का जन्मदिन\, ज
+ िन्होंने सिख धर्म की स्थाप
+ ना की।\nपूरे चाँद का दिन।\nव्
+ रत एक दिन पहले\, शनिवार\, 13 नवं
+ बर को है।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती और पूर्
+ णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 25
+  नवंबर\, सुबह 6:14 से 8:23 तक।\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271125T004348Z
+DTEND:20271125T025245Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nपटना क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, शनिवार\, 27 नवंबर को 
+ है।\nपटना के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, दोपहर 12:45 से 2:52 तक।\n
+ पटना के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T071528Z
+DTEND:20271210T092228Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nपटना के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:कार्तिगई दीपम
+DESCRIPTION:तमिलनाडु में घरों और मं
+ दिरों में दीये जलाए जाते है
+ ं।\nपटना के समय के अनुसार।\nhttp
+ s://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कार्तिगई दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 6:32 से 8:39 तक।\nप
+ टना के समय के अनुसार।\nhttps://easypan
+ chang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T010226Z
+DTEND:20271224T030858Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nपटना के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 6:37 से 8:45 तक।\nपटना 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T010710Z
+DTEND:20280109T031450Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nपटन
+ ा के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280112-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, मंगलवार\, 11 जनवर
+ ी को है।\nपटना के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nपटना के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-h
+ ai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 6:36 से 8:46 तक।\nपटना
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280123T010618Z
+DTEND:20280123T031615Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nपटना के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-patna-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपटना के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

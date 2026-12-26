@@ -1,0 +1,2346 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, Manchester
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Manchester के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261104-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20261105
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 5 
+ नवंबर\, दोपहर 12:47 से 2:38 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261104-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T124729Z
+DTEND:20261105T143808Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nManchester के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 4:44 से 6:18 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261107-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261107
+DTEND;VALUE=DATE:20261108
+SUMMARY:छोटी दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\nMa
+ nchester के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:दिवाली
+DESCRIPTION:दीयों का त्योहार\, अमाव
+ स्या की रात को।\nपूजा का समय 
+ शाम 4:35 से 6:10 तक।\nइस दिन चाँद न
+ हीं दिखता। परिवार अपने पित
+ रों को याद करते हैं।\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/diwa
+ li-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 2:34 से शाम 4:22 तक।\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/diwali-
+ kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nManchester के समय के अनुसार।\n
+ https://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 21 
+ नवंबर\, सुबह 7:45 से 9:25 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261120-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T074517Z
+DTEND:20261121T092459Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261123-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+SUMMARY:देव दिवाली
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:गुरु नानक जयंती और कार्त
+ िगई दीपम और पूर्णिमा
+DESCRIPTION:गुरु नानक का जन्मदिन\, ज
+ िन्होंने सिख धर्म की स्थाप
+ ना की।\nतमिलनाडु में घरों और
+  मंदिरों में दीये जलाए जाते 
+ हैं।\nपूरे चाँद का दिन।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती और कार्
+ तिगई दीपम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, सुबह 8:07 से 9:40 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T080723Z
+DTEND:20261205T094011Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261208-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 8:23 से 9:52 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261221T082248Z
+DTEND:20261221T095229Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261223-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261223
+DTEND;VALUE=DATE:20261224
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 8:24 से 9:56 तक।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270104T082413Z
+DTEND:20270104T095605Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nManchester के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270113-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270114
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nManchester के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nManchester के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270119
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 19
+  जनवरी\, सुबह 8:13 से 9:52 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270118-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T081257Z
+DTEND:20270119T095142Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 2 
+ फरवरी\, दोपहर 1:17 से 3:05 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270201-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T131658Z
+DTEND:20270202T150503Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:वसंत का आगमन। लोग पीले 
+ कपड़े पहनते हैं और माँ सरस्
+ वती की पूजा करते हैं।\nपूजा 
+ का समय सुबह 7:36 से दोपहर 12:24 तक
+ ।\nManchester के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/basant-panchami-kab-hai/
+URL:https://easypanchang.com/hi/basant-panchami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 7:22 से 8:58 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270218T072146Z
+DTEND:20270218T085757Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nManchester के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270220-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:थाई पूसम और पूर्णिमा
+DESCRIPTION:भगवान मुरुगन का त्योहा
+ र।\nपूरे चाँद का दिन।\nManchester के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/pur
+ nima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:थाई पूसम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270303
+DTEND;VALUE=DATE:20270304
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 4 
+ मार्च\, सुबह 8:32 से 9:03 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270303-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T083157Z
+DTEND:20270304T090243Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nManchester के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:भगवान शिव की महान रात। 
+ लोग व्रत रखते हैं और रात भर 
+ जागते हैं।\nपूजा का समय रात 1
+ 1:54 से 12:45 तक।\nManchester के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/mahashivratri-kab-hai/
+URL:https://easypanchang.com/hi/mahashivratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 7 मार्च को 
+ है।\nManchester के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, सुबह 6:15 से 8:40 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T061438Z
+DTEND:20270319T083942Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nManchester के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270321-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:होलिका दहन
+DESCRIPTION:होली से एक दिन पहले शाम 
+ को जलाई जाने वाली आग।\nपूजा 
+ का समय रात 11:45 से 12:16 तक।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होलिका दहन
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होली
+DESCRIPTION:रंगों का त्योहार।\nपूरे
+  चाँद का दिन।\nव्रत एक दिन पह
+ ले\, रविवार\, 21 मार्च को है।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270402
+DTEND;VALUE=DATE:20270403
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 3 अ
+ प्रैल\, सुबह 6:38 से 9:16 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270402-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T053817Z
+DTEND:20270403T081607Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270406-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270407
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:उगादी और गुड़ी पड़वा और च
+ ैत्र नवरात्रि प्रारंभ
+DESCRIPTION:भारत के कई हिस्सों में 
+ नया साल।\nवसंत में माँ दुर्ग
+ ा की नौ रातें।\nपूजा का समय स
+ ुबह 6:29 से 10:57 तक।\nManchester के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उगादी और गुड़ी पड़वा और
+  चैत्र नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270414-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270415
+SUMMARY:पुथांडु और बैसाखी और राम 
+ नवमी
+DESCRIPTION:तमिल नव वर्ष।\nपंजाब मे
+ ं नया साल और फसल का त्योहार।
+ \nभगवान राम का जन्मदिन।\nपूज
+ ा का समय सुबह 11:46 से दोपहर 2:33 
+ तक।\nManchester के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/ram-navami-kab-hai/
+URL:https://easypanchang.com/hi/ram-navami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पुथांडु और बैसाखी और रा
+ म नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:विषु
+DESCRIPTION:केरल में नया साल।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विषु
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270416
+DTEND;VALUE=DATE:20270417
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 17 
+ अप्रैल\, दोपहर 2:34 से शाम 5:23 तक
+ ।\nManchester के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270416-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T133355Z
+DTEND:20270417T162326Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nManchester के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270420-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270421
+SUMMARY:हनुमान जयंती और पूर्णिम
+ ा
+DESCRIPTION:हनुमान जी का जन्मदिन।\n
+ पूरे चाँद का दिन।\nManchester के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/purnima-ka
+ b-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:हनुमान जयंती और पूर्णि
+ मा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 5:31 से 8:33 तक।\nManchester के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270503T043059Z
+DTEND:20270503T073310Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, बुधवार\, 5 मई को है।\
+ nManchester के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270508-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:नई शुरुआत करने\, दान देन
+ े और सोना खरीदने का दिन।\nपू
+ जा का समय सुबह 7:13 से दोपहर 1:06 
+ तक।\nManchester के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 5:06 से 8:18 तक।\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270517T040555Z
+DTEND:20270517T071754Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:भगवान बुद्ध के जन्म और 
+ ज्ञान प्राप्ति का दिन।\nपूर
+ े चाँद का दिन।\nव्रत एक दिन प
+ हले\, बुधवार\, 19 मई को है।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270531
+DTEND;VALUE=DATE:20270601
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 1 
+ जून\, दोपहर 2:47 से शाम 6:07 तक।\nManc
+ hester के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270531-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T134708Z
+DTEND:20270601T170709Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nManchester के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270614
+DTEND;VALUE=DATE:20270615
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 15
+  जून\, सुबह 4:40 से 8:04 तक।\nManchester के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270614-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T033936Z
+DTEND:20270615T070335Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270618-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270619
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 4:44 से 8:08 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270701T034423Z
+DTEND:20270701T070740Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270703-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:रथ यात्रा
+DESCRIPTION:भगवान जगन्नाथ का रथ उत्
+ सव।\nManchester के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रथ यात्रा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 4:59 से 8:17 तक।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270715T035845Z
+DTEND:20270715T071704Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:गुरु पूर्णिमा
+DESCRIPTION:अपने गुरुओं को धन्यवाद 
+ देने का दिन।\nपूरे चाँद का द
+ िन।\nव्रत एक दिन पहले\, शनिवा
+ र\, 17 जुलाई को है।\nManchester के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-ha
+ i/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270729
+DTEND;VALUE=DATE:20270730
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  30 जुलाई\, सुबह 6:00 से 8:30 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270729-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T045945Z
+DTEND:20270730T073029Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, रविवार\, 1 अगस्त को 
+ है।\nManchester के समय के अनुसार।\nhtt
+ ps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270812
+DTEND;VALUE=DATE:20270813
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  13 अगस्त\, सुबह 5:45 से 8:44 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270812-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T044431Z
+DTEND:20270813T074401Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Manchester के समय के अनुसार।\nhttps://easypa
+ nchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270816-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270816
+DTEND;VALUE=DATE:20270817
+SUMMARY:रक्षाबंधन
+DESCRIPTION:बहनें अपने भाइयों की कल
+ ाई पर राखी बाँधती हैं।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/raksha-bandhan-kab-hai/
+URL:https://easypanchang.com/hi/raksha-bandhan-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, सोमवार\, 16 अगस्त 
+ को है।\nManchester के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:भगवान कृष्ण का जन्मदिन\
+ , जो आधी रात को मनाया जाता है
+ ।\nपूजा का समय रात 12:52 से 1:31 तक
+ ।\nManchester के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/janmashtami-kab-hai/
+URL:https://easypanchang.com/hi/janmashtami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 28 
+ अगस्त\, दोपहर 2:33 से शाम 5:21 तक।
+ \nManchester के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270827-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T133327Z
+DTEND:20270828T162104Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nManchester के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270903-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270903
+DTEND;VALUE=DATE:20270904
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:गणेश जी का जन्मदिन। दस 
+ दिन का उत्सव शुरू होता है।\n
+ पूजा का समय सुबह 11:46 से दोपहर
+  2:29 तक।\nManchester के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+URL:https://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:37 से 9:12 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270912T053643Z
+DTEND:20270912T081156Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nManchester
+  के समय के अनुसार।\nhttps://easypanchang.com
+ /hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270912-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:ओणम
+DESCRIPTION:केरल का फसल का त्योहार\, 
+ फूलों की रंगोली और बड़े भोज 
+ के साथ।\nManchester के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:अनंत चतुर्दशी
+DESCRIPTION:इस दिन गणेश जी की मूर्त
+ ियों का विसर्जन होता है।\nManche
+ ster के समय के अनुसार।\nhttps://easypanchang
+ .com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अनंत चतुर्दशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270915-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 7:03 से 9:26 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270927T060255Z
+DTEND:20270927T082532Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:सर्वपितृ अमावस्या
+DESCRIPTION:पितरों को याद करने का स
+ बसे महत्वपूर्ण दिन।\nइस दिन 
+ चाँद नहीं दिखता। परिवार अप
+ ने पितरों को याद करते हैं।\nMa
+ nchester के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सर्वपितृ अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:नवरात्रि प्रारंभ
+DESCRIPTION:माँ दुर्गा की नौ रातें।
+ \nपूजा का समय सुबह 7:08 से 8:55 तक।
+ \nManchester के समय के अनुसार।\nhttps://easy
+ panchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271007-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:दुर्गा अष्टमी
+DESCRIPTION:नवरात्रि का आठवाँ दिन।\
+ nManchester के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा अष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:महानवमी
+DESCRIPTION:नवरात्रि का नौवाँ दिन।\
+ nManchester के समय के अनुसार।\nhttps://easyp
+ anchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महानवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:दशहरा
+DESCRIPTION:बुराई पर अच्छाई की जीत।
+  रावण के पुतले जलाए जाते हैं
+ ।\nपूजा का समय दोपहर 2:46 से 3:30 त
+ क।\nManchester के समय के अनुसार।\nhttps:
+ //easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 7:30 से 9:40 तक।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271012T062951Z
+DTEND:20271012T083955Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:शरद ऋतु का पूरा चाँद। ख
+ ीर को चाँदनी में रखा जाता है
+ ।\nManchester के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शरद पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271018-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271018
+DTEND;VALUE=DATE:20271019
+SUMMARY:करवा चौथ
+DESCRIPTION:विवाहित महिलाएँ सूर्य
+ ोदय से चाँद दिखने तक व्रत रख
+ ती हैं।\nपूजा का समय शाम 6:06 स
+ े 7:28 तक।\nचंद्रोदय शाम 6:55 बजे
+ ।\nManchester के समय के अनुसार।\nhttps://e
+ asypanchang.com/hi/karwa-chauth-kab-hai/
+URL:https://easypanchang.com/hi/karwa-chauth-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:करवा चौथ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271025
+DTEND;VALUE=DATE:20271026
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 26
+  अक्टूबर\, सुबह 7:56 से 9:55 तक।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271025-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T065558Z
+DTEND:20271026T085435Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nManchester के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 5:47 से 6:20 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 6:2
+ 0 से 7:55 तक।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:गोवर्धन पूजा और अमावस्य
+ ा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 3:47 से शाम 5:43 तक।\nइस दिन च
+ ाँद नहीं दिखता। परिवार अपन
+ े पितरों को याद करते हैं।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा और अमावस्
+ या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nManchester 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nManchester के समय के अनुसार।\n
+ https://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 10 
+ नवंबर\, दोपहर 12:46 से 2:33 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271109-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T124604Z
+DTEND:20271110T143314Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:देव दिवाली और गुरु नानक ज
+ यंती और पूर्णिमा
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nगुरु 
+ नानक का जन्मदिन\, जिन्होंने 
+ सिख धर्म की स्थापना की।\nपूर
+ े चाँद का दिन।\nManchester के समय के
+  अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और गुरु नानक
+  जयंती और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271123
+DTEND;VALUE=DATE:20271124
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 24 
+ नवंबर\, दोपहर 12:44 से 2:22 तक।\nManchest
+ er के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271123-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T124421Z
+DTEND:20271124T142227Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271127-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  10 दिसंबर\, सुबह 8:13 से 9:45 तक।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271209-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T081319Z
+DTEND:20271210T094435Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nManchester के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271211-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:कार्तिगई दीपम
+DESCRIPTION:तमिलनाडु में घरों और मं
+ दिरों में दीये जलाए जाते है
+ ं।\nManchester के समय के अनुसार।\nhttps:
+ //easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कार्तिगई दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, सुबह 8:24 से 9:54 तक।\nManch
+ ester के समय के अनुसार।\nhttps://easypanchan
+ g.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T082401Z
+DTEND:20271224T095346Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nManchester के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271227-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271227
+DTEND;VALUE=DATE:20271228
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 8:22 से 9:56 तक।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280109T082159Z
+DTEND:20280109T095536Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280111-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280111
+DTEND;VALUE=DATE:20280112
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nManchester क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nManchester के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nManchester के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280121
+DTEND;VALUE=DATE:20280122
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 22 
+ जनवरी\, दोपहर 1:54 से 2:51 तक।\nMancheste
+ r के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280121-eat-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T135414Z
+DTEND:20280122T145116Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nManchester के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-manchester-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nManchester के समय के अनुस
+ ार।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR

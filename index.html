@@ -103,7 +103,13 @@ h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 
 .part{padding:44px var(--x) 0;max-width:1480px;margin:0 auto}
 #pages{padding-bottom:64px}
-#pages p{display:flex;flex-wrap:wrap;gap:8px 32px;margin-top:14px;font-size:19px;font-weight:600}
+.to{margin-top:22px;font-size:19px;font-weight:600}
+.to a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+.to a:hover{color:var(--gold)}
+#pages section{display:grid;grid-template-columns:150px 1fr;gap:0 24px;margin-top:20px}
+#pages h3{margin:0;font-size:19px;font-weight:400;line-height:1.4}
+#pages p{margin:0;display:flex;flex-wrap:wrap;gap:8px 32px;font-size:19px;font-weight:600}
+@media (max-width:900px){#pages section{display:block}#pages p{margin-top:4px}}
 #pages a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;white-space:nowrap}
 #pages a:hover{color:var(--gold)}
 #lead{margin-top:10px;font-size:18px;line-height:1.42;text-wrap:pretty}
@@ -244,15 +250,15 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
   </div>
 </section>
 <nav id="strip" aria-label="Days of this Moon month"><div id="when"><b id="mon"></b><div><button class="link" id="prev">Earlier</button><button class="link" id="next">Later</button></div><div class="key"><span><i></i>Festival</span><span><i class="s"></i>Fast</span></div></div><div id="days"></div></nav>
-<div class="part" id="mid"><section id="pray"><h2 id="prayH"></h2><p id="lead"></p><ol id="hours"></ol></section>
-<section id="soon"><h2>Coming up</h2><div id="list"></div></section></div>
+<div class="part" id="mid"><section id="pray"><h2 id="prayH"></h2><p id="lead"></p><ol id="hours"></ol><p class="to"><a href="choghadiya/">See today's choghadiya</a></p></section>
+<section id="soon"><h2>Coming up</h2><div id="list"></div><p class="to"><a href="calendar/">Get these dates in your phone's calendar</a></p></section></div>
 <section class="part" id="more"><h2>What the words mean</h2><dl id="words"></dl></section>
 <section class="part" id="phone"><h2>Put the panchang on your phone</h2><div class="in"><img src="icon-192.png" width="84" height="84" alt=""><p>It gets its own icon and opens like an app. There is nothing to download from a store.</p></div>
 <button class="go" id="install" hidden>Add it to my home screen</button>
 <div class="os"><div id="ios"><h3>iPhone and iPad</h3><ol><li>Open easypanchang.com in Safari.</li><li>Tap the Share button <svg viewBox="4 1 16 22" style="width:17px" aria-hidden="true"><path d="M12 15V3.5M7.8 7.3 12 3.2l4.2 4.1M8 10.5H5.5v10h13v-10H16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>. If you do not see it, tap the menu button next to the address first.</li><li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Leave <b>Open as Web App</b> switched on and tap <b>Add</b>.</li></ol></div>
 <div id="android"><h3>Android</h3><ol><li>Open easypanchang.com in Chrome.</li><li>Tap the three dots <svg viewBox="8 1 8 22" style="width:9px" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="5" r="2.1"/><circle cx="12" cy="12" r="2.1"/><circle cx="12" cy="19" r="2.1"/></g></svg> next to the address.</li><li>Tap <b>Install and create shortcut</b>. Older phones say <b>Add to Home screen</b>.</li><li>Tap <b>Install</b>.</li></ol></div></div></section>
 </main>
-<nav class="part" id="pages"><h2>Pages to save or share</h2><p><a href="tithi-today/">Today's tithi</a><a href="ekadashi/">All Ekadashi dates</a><a href="purnima/">All Purnima dates</a><a href="amavasya/">All Amavasya dates</a><a href="holi/">When is Holi?</a></p><p lang="hi"><a href="hi/aaj-ki-tithi/">आज की तिथि</a><a href="hi/ekadashi-kab-hai/">एकादशी कब है?</a><a href="hi/purnima-kab-hai/">पूर्णिमा कब है?</a><a href="hi/amavasya-kab-hai/">अमावस्या कब है?</a><a href="hi/holi-kab-hai/">होली कब है?</a></p></nav>
+<nav class="part" id="pages"><h2>Pages to save or share</h2><section><h3>Today</h3><p><a href="tithi-today/">Tithi</a><a href="choghadiya/">Choghadiya</a><a href="rahu-kaal/">Rahu Kaal</a></p></section><section><h3>When is it?</h3><p><a href="ekadashi/">Ekadashi</a><a href="purnima/">Purnima</a><a href="amavasya/">Amavasya</a><a href="makar-sankranti/">Makar Sankranti</a><a href="vasant-panchami/">Vasant Panchami</a><a href="maha-shivratri/">Maha Shivaratri</a><a href="holi/">Holi</a><a href="navratri/">Navratri</a><a href="ram-navami/">Rama Navami</a><a href="raksha-bandhan/">Raksha Bandhan</a><a href="janmashtami/">Janmashtami</a><a href="ganesh-chaturthi/">Ganesh Chaturthi</a><a href="karwa-chauth/">Karwa Chauth</a><a href="diwali/">Diwali</a></p></section><section><h3>For you</h3><p><a href="calendar/">Get reminders in your calendar</a><a href="birth-star/">Find your birth star</a></p></section></nav>
 <footer><h2>About the times</h2><div>
 <p>Tithi and nakshatra times are within 15 seconds of NASA's data for 2026 and 2027.</p>
 <p>Fasts, festivals and prayer times follow the North Indian calendar. The festival dates for 2026 and 2027 were compared with the holiday lists of the Indian government and with three other calendars. Calendars sometimes differ by a day, and so may your family or temple, so ask them when it matters.</p>
@@ -262,6 +268,6 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p></div><p class="legal"><span>Visits are counted with Google Analytics. In Europe you are asked first.</span><a href="about/">About Easy Panchang</a><a href="about/#privacy">Privacy and cookies</a></p></footer>
 <dialog id="dlg"><div id="pick"><h2>Where are you?</h2><input id="q" type="text" placeholder="Type a city" aria-label="City" autocomplete="off" spellcheck="false" enterkeyhint="search"><button id="here">Use my location</button><p id="msg" hidden></p><ul id="res"></ul></div></dialog>
 <dialog id="gd"><div id="guide"></div></dialog>
-<script type="module" src="app.js?my4o0ztr"></script>
+<script type="module" src="app.js?my4wr13t"></script>
 </body>
 </html>

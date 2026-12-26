@@ -1,0 +1,2332 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Easy Panchang//easypanchang.com//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:आसान पंचांग\, Brisbane
+X-WR-CALDESC:easypanchang.com से व्रत और त्योह
+ ार\, Brisbane के समय के अनुसार।
+REFRESH-INTERVAL;VALUE=DURATION:P7D
+X-PUBLISHED-TTL:P7D
+COLOR:goldenrod
+X-APPLE-CALENDAR-COLOR:#E59500
+BEGIN:VEVENT
+UID:20261105-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261106
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  6 नवंबर\, सुबह 4:54 से 7:33 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261105-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261105T185334Z
+DTEND:20261105T213249Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nBrisbane के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261106-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261106
+DTEND;VALUE=DATE:20261107
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 6:55 से रात 8:18 तक।
+ \nBrisbane के समय के अनुसार।\nhttps://easypa
+ nchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261108-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261108
+DTEND;VALUE=DATE:20261109
+SUMMARY:छोटी दिवाली और दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\n
+ दीयों का त्योहार\, अमावस्या 
+ की रात को।\nपूजा का समय शाम 6:4
+ 6 से रात 8:19 तक।\nBrisbane के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली और दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261109-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261109
+DTEND;VALUE=DATE:20261110
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261110-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 3:32 से शाम 6:13 तक।\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/diwali-kab
+ -hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261111-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261115-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nBrisbane के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261121
+DTEND;VALUE=DATE:20261122
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 22 
+ नवंबर\, सुबह 4:46 से 7:29 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261121-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261121T184601Z
+DTEND:20261121T212913Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261124-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:देव दिवाली और गुरु नानक ज
+ यंती और कार्तिगई दीपम और पू
+ र्णिमा
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nगुरु 
+ नानक का जन्मदिन\, जिन्होंने 
+ सिख धर्म की स्थापना की।\nतमि
+ लनाडु में घरों और मंदिरों म
+ ें दीये जलाए जाते हैं।\nपूरे
+  चाँद का दिन।\nBrisbane के समय के अ
+ नुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली और गुरु नानक
+  जयंती और कार्तिगई दीपम और प
+ ूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 5 द
+ िसंबर\, दोपहर 1:01 से 3:47 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261204-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261205T030107Z
+DTEND:20261205T054634Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nBrisbane के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261209-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, मंगलवार\, 8 दिसंबर 
+ को है।\nBrisbane के समय के अनुसार।
+ \nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 21 
+ दिसंबर\, सुबह 6:05 से 7:36 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261220-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20261220T200528Z
+DTEND:20261220T213552Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20261224-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 4 ज
+ नवरी\, सुबह 4:58 से 7:44 तक।\nBrisbane के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270103-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270103T185744Z
+DTEND:20270103T214337Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nBrisbane के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270114-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nBrisbane के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270115-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nBrisbane के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270119
+DTEND;VALUE=DATE:20270120
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 20 
+ जनवरी\, सुबह 5:10 से 7:54 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270119-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270119T191016Z
+DTEND:20270119T215335Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270122-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270123
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270202
+DTEND;VALUE=DATE:20270203
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 3 फ
+ रवरी\, सुबह 5:22 से 8:02 तक।\nBrisbane के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270202-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270202T192140Z
+DTEND:20270202T220134Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270206-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270211-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270211
+DTEND;VALUE=DATE:20270212
+SUMMARY:वसंत पंचमी
+DESCRIPTION:वसंत का आगमन। लोग पीले 
+ कपड़े पहनते हैं और माँ सरस्
+ वती की पूजा करते हैं।\nपूजा 
+ का समय सुबह 7:35 से दोपहर 12:02 तक
+ ।\nBrisbane के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/basant-panchami-kab-hai/
+URL:https://easypanchang.com/hi/basant-panchami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वसंत पंचमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270217
+DTEND;VALUE=DATE:20270218
+SUMMARY:जया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 18
+  फरवरी\, सुबह 5:33 से 8:08 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270217-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270217T193255Z
+DTEND:20270217T220824Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:जया एकादशी\nBrisbane के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270221-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:थाई पूसम और पूर्णिमा
+DESCRIPTION:भगवान मुरुगन का त्योहा
+ र।\nपूरे चाँद का दिन।\nव्रत ए
+ क दिन पहले\, शनिवार\, 20 फरवरी क
+ ो है।\nBrisbane के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:थाई पूसम और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:विजया एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  5 मार्च\, सुबह 5:43 से 8:13 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:विजया एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270304-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270304T194236Z
+DTEND:20270304T221316Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:विजया एकादशी\nBrisbane के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270306-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:महाशिवरात्रि
+DESCRIPTION:भगवान शिव की महान रात। 
+ लोग व्रत रखते हैं और रात भर 
+ जागते हैं।\nपूजा का समय रात 1
+ 1:36 से 12:22 तक।\nBrisbane के समय के अनु
+ सार।\nhttps://easypanchang.com/hi/mahashivratri-kab-hai/
+URL:https://easypanchang.com/hi/mahashivratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:महाशिवरात्रि
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270308-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270309
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:आमलकी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  19 मार्च\, दोपहर 1:09 से 3:35 तक।\nBrisb
+ ane के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:आमलकी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270318-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270319T030839Z
+DTEND:20270319T053442Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:आमलकी एकादशी\nBrisbane के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270322-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:होलिका दहन और पूर्णिमा
+DESCRIPTION:होली से एक दिन पहले शाम 
+ को जलाई जाने वाली आग।\nपूजा 
+ का समय शाम 5:57 से रात 8:20 तक।\nप
+ ूरे चाँद का दिन।\nBrisbane के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होलिका दहन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270323-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270323
+DTEND;VALUE=DATE:20270324
+SUMMARY:होली
+DESCRIPTION:रंगों का त्योहार।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ holi-kab-hai/
+URL:https://easypanchang.com/hi/holi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:होली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270403-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+SUMMARY:पापमोचनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 4 अ
+ प्रैल\, सुबह 5:59 से 8:20 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापमोचनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270403-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270403T195845Z
+DTEND:20270403T221935Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापमोचनी एकादशी\nBrisbane के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270407-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270407
+DTEND;VALUE=DATE:20270408
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, मंगलवार\, 6 अप्रैल 
+ को है।\nBrisbane के समय के अनुसार।
+ \nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270408-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:उगादी और गुड़ी पड़वा और च
+ ैत्र नवरात्रि प्रारंभ
+DESCRIPTION:भारत के कई हिस्सों में 
+ नया साल।\nवसंत में माँ दुर्ग
+ ा की नौ रातें।\nपूजा का समय स
+ ुबह 6:01 से 8:59 तक।\nBrisbane के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उगादी और गुड़ी पड़वा और
+  चैत्र नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270415-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:पुथांडु और बैसाखी और विष
+ ु और राम नवमी
+DESCRIPTION:तमिल नव वर्ष।\nपंजाब मे
+ ं नया साल और फसल का त्योहार।
+ \nकेरल में नया साल।\nभगवान रा
+ म का जन्मदिन।\nपूजा का समय स
+ ुबह 10:39 से दोपहर 12:57 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ram-navami-kab-hai/
+URL:https://easypanchang.com/hi/ram-navami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पुथांडु और बैसाखी और वि
+ षु और राम नवमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:कामदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 18 
+ अप्रैल\, सुबह 6:06 से 8:22 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270417-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270417T200558Z
+DTEND:20270417T222228Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामदा एकादशी\nBrisbane के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-
+ hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270421-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270421
+DTEND;VALUE=DATE:20270422
+SUMMARY:हनुमान जयंती और पूर्णिम
+ ा
+DESCRIPTION:हनुमान जी का जन्मदिन।\n
+ पूरे चाँद का दिन।\nव्रत एक द
+ िन पहले\, मंगलवार\, 20 अप्रैल क
+ ो है।\nBrisbane के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:हनुमान जयंती और पूर्णि
+ मा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:वरुथिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 3 म
+ ई\, सुबह 6:25 से 8:26 तक।\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:वरुथिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270502-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270502T202522Z
+DTEND:20270502T222620Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:वरुथिनी एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270506-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270509-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:अक्षय तृतीया
+DESCRIPTION:नई शुरुआत करने\, दान देन
+ े और सोना खरीदने का दिन।\nपू
+ जा का समय सुबह 6:17 से 11:44 तक।\nBrisb
+ ane के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अक्षय तृतीया
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:मोहिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 17 
+ मई\, सुबह 6:22 से 8:31 तक।\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोहिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270516-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270516T202158Z
+DTEND:20270516T223050Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोहिनी एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270520-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270520
+DTEND;VALUE=DATE:20270521
+SUMMARY:बुद्ध पूर्णिमा
+DESCRIPTION:भगवान बुद्ध के जन्म और 
+ ज्ञान प्राप्ति का दिन।\nपूर
+ े चाँद का दिन।\nBrisbane के समय के 
+ अनुसार।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:बुद्ध पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:अपरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 2 ज
+ ून\, सुबह 6:30 से 8:37 तक।\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अपरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270601-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270601T203025Z
+DTEND:20270601T223632Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अपरा एकादशी\nBrisbane के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270604-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270604
+DTEND;VALUE=DATE:20270605
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270616
+SUMMARY:निर्जला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 16 
+ जून\, सुबह 6:36 से 7:01 तक।\nBrisbane के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:निर्जला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270615-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270615T203605Z
+DTEND:20270615T210119Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:निर्जला एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270619-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, शुक्रवार\, 18 जून 
+ को है।\nBrisbane के समय के अनुसार।
+ \nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270630
+DTEND;VALUE=DATE:20270701
+SUMMARY:योगिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 1 
+ जुलाई\, सुबह 6:39 से 8:44 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:योगिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270630-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270630T203849Z
+DTEND:20270630T224358Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:योगिनी एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270704-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270704
+DTEND;VALUE=DATE:20270705
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270705-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+SUMMARY:रथ यात्रा
+DESCRIPTION:भगवान जगन्नाथ का रथ उत्
+ सव।\nBrisbane के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रथ यात्रा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270715
+SUMMARY:देवशयनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 15
+  जुलाई\, सुबह 6:37 से 8:44 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवशयनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270714-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270714T203715Z
+DTEND:20270714T224355Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवशयनी एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270718-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:गुरु पूर्णिमा
+DESCRIPTION:अपने गुरुओं को धन्यवाद 
+ देने का दिन।\nपूरे चाँद का द
+ िन।\nBrisbane के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270731
+SUMMARY:कामिका एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 31 
+ जुलाई\, सुबह 6:30 से 6:49 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कामिका एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270730-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270730T203012Z
+DTEND:20270730T204852Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:कामिका एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270802-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270802
+DTEND;VALUE=DATE:20270803
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270814
+SUMMARY:श्रावण पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 14 
+ अगस्त\, सुबह 6:20 से 8:33 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:श्रावण पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270813-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270813T201951Z
+DTEND:20270813T223303Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:श्रावण पुत्रदा एकादशी\n
+ Brisbane के समय के अनुसार।\nhttps://easypanc
+ hang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270817-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270817
+DTEND;VALUE=DATE:20270818
+SUMMARY:रक्षाबंधन और पूर्णिमा
+DESCRIPTION:बहनें अपने भाइयों की कल
+ ाई पर राखी बाँधती हैं।\nपूजा
+  का समय सुबह 6:17 से शाम 5:29 तक।\n
+ पूरे चाँद का दिन।\nBrisbane के समय
+  के अनुसार।\nhttps://easypanchang.com/hi/raksha-bandha
+ n-kab-hai/
+URL:https://easypanchang.com/hi/raksha-bandhan-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रक्षाबंधन और पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270825-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270825
+DTEND;VALUE=DATE:20270826
+SUMMARY:जन्माष्टमी
+DESCRIPTION:भगवान कृष्ण का जन्मदिन\
+ , जो आधी रात को मनाया जाता है
+ ।\nपूजा का समय रात 11:25 से 12:15 तक
+ ।\nBrisbane के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/janmashtami-kab-hai/
+URL:https://easypanchang.com/hi/janmashtami-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:जन्माष्टमी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:अजा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 29 
+ अगस्त\, सुबह 6:05 से 8:23 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अजा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270828-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270828T200523Z
+DTEND:20270828T222255Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:अजा एकादशी\nBrisbane के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270831-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270831
+DTEND;VALUE=DATE:20270901
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270904-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:गणेश चतुर्थी
+DESCRIPTION:गणेश जी का जन्मदिन। दस 
+ दिन का उत्सव शुरू होता है।\n
+ पूजा का समय सुबह 10:38 से दोपहर
+  12:57 तक।\nBrisbane के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+URL:https://easypanchang.com/hi/ganesh-chaturthi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गणेश चतुर्थी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:परिवर्तिनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 12 
+ सितंबर\, सुबह 6:46 से 8:12 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:परिवर्तिनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270911-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270911T204536Z
+DTEND:20270911T221147Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:परिवर्तिनी एकादशी\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270913-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:ओणम
+DESCRIPTION:केरल का फसल का त्योहार\, 
+ फूलों की रंगोली और बड़े भोज 
+ के साथ।\nBrisbane के समय के अनुसार
+ ।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:ओणम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270914-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270914
+DTEND;VALUE=DATE:20270915
+SUMMARY:अनंत चतुर्दशी
+DESCRIPTION:इस दिन गणेश जी की मूर्त
+ ियों का विसर्जन होता है।\nBrisba
+ ne के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अनंत चतुर्दशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270916-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nव्रत 
+ एक दिन पहले\, बुधवार\, 15 सितंब
+ र को है।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:इंदिरा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय सोमवार\, 27 
+ सितंबर\, सुबह 5:36 से 7:59 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:इंदिरा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270926-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20270926T193614Z
+DTEND:20270926T215914Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:इंदिरा एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270929-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270929
+DTEND;VALUE=DATE:20270930
+SUMMARY:सर्वपितृ अमावस्या
+DESCRIPTION:पितरों को याद करने का स
+ बसे महत्वपूर्ण दिन।\nBrisbane के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/aaj-
+ ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सर्वपितृ अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20270930-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271001-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271002
+SUMMARY:नवरात्रि प्रारंभ
+DESCRIPTION:माँ दुर्गा की नौ रातें।
+ \nपूजा का समय सुबह 5:28 से 6:42 तक।
+ \nBrisbane के समय के अनुसार।\nhttps://easypa
+ nchang.com/hi/navratri-kab-hai/
+URL:https://easypanchang.com/hi/navratri-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:नवरात्रि प्रारंभ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271008-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271008
+DTEND;VALUE=DATE:20271009
+SUMMARY:दुर्गा अष्टमी और महानवम
+ ी
+DESCRIPTION:नवरात्रि का आठवाँ दिन।\
+ nनवरात्रि का नौवाँ दिन।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दुर्गा अष्टमी और महानव
+ मी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271009-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:दशहरा
+DESCRIPTION:बुराई पर अच्छाई की जीत।
+  रावण के पुतले जलाए जाते हैं
+ ।\nपूजा का समय दोपहर 1:41 से 2:31 त
+ क।\nBrisbane के समय के अनुसार।\nhttps://
+ easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दशहरा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271011
+DTEND;VALUE=DATE:20271012
+SUMMARY:पापांकुशा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय मंगलवार\, 12
+  अक्टूबर\, सुबह 5:16 से 7:47 तक।\nBrisb
+ ane के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पापांकुशा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271011-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271011T191550Z
+DTEND:20271011T214724Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पापांकुशा एकादशी\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271014-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:शरद पूर्णिमा
+DESCRIPTION:शरद ऋतु का पूरा चाँद। ख
+ ीर को चाँदनी में रखा जाता है
+ ।\nBrisbane के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:शरद पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271015-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271016
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271019-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271019
+DTEND;VALUE=DATE:20271020
+SUMMARY:करवा चौथ
+DESCRIPTION:विवाहित महिलाएँ सूर्य
+ ोदय से चाँद दिखने तक व्रत रख
+ ती हैं।\nपूजा का समय शाम 5:58 स
+ े 7:05 तक।\nचंद्रोदय रात 9:52 बजे
+ ।\nBrisbane के समय के अनुसार।\nhttps://eas
+ ypanchang.com/hi/karwa-chauth-kab-hai/
+URL:https://easypanchang.com/hi/karwa-chauth-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:करवा चौथ
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271026
+DTEND;VALUE=DATE:20271027
+SUMMARY:रमा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय बुधवार\, 27 
+ अक्टूबर\, सुबह 5:01 से 5:34 तक।\nBrisba
+ ne के समय के अनुसार।\nhttps://easypanchang.c
+ om/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:रमा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271026-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271026T190122Z
+DTEND:20271026T193358Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:रमा एकादशी\nBrisbane के समय क
+ े अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271027-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+SUMMARY:धनतेरस
+DESCRIPTION:धन और सेहत के लिए पूजा। 
+ बहुत से लोग सोना\, चाँदी या र
+ सोई का सामान खरीदते हैं।\nपू
+ जा का समय शाम 7:35 से रात 8:14 तक।
+ \nBrisbane के समय के अनुसार।\nhttps://easypa
+ nchang.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:धनतेरस
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271028-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:छोटी दिवाली
+DESCRIPTION:दिवाली से एक दिन पहले। 
+ इस दिन पहले दीये जलते हैं।\nBr
+ isbane के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छोटी दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271029-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:दिवाली
+DESCRIPTION:दीयों का त्योहार\, अमाव
+ स्या की रात को।\nपूजा का समय 
+ शाम 7:27 से रात 8:15 तक।\nइस दिन च
+ ाँद नहीं दिखता। परिवार अपन
+ े पितरों को याद करते हैं।\nBrisb
+ ane के समय के अनुसार।\nhttps://easypanchang.
+ com/hi/diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271030-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:गोवर्धन पूजा
+DESCRIPTION:भगवान कृष्ण ने ब्रज के 
+ लोगों को बचाने के लिए पर्वत 
+ उठाया था। इस दिन अन्नकूट का 
+ भोग लगता है।\nपूजा का समय दो
+ पहर 3:28 से शाम 6:05 तक।\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/diwali-kab
+ -hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गोवर्धन पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271031-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:भाई दूज
+DESCRIPTION:भाई और बहन का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ diwali-kab-hai/
+URL:https://easypanchang.com/hi/diwali-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:भाई दूज
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271104-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271104
+DTEND;VALUE=DATE:20271105
+SUMMARY:छठ पूजा
+DESCRIPTION:लोग पानी में खड़े होकर 
+ डूबते सूर्य को अर्घ्य देते 
+ हैं।\nBrisbane के समय के अनुसार।\nht
+ tps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:छठ पूजा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271111
+SUMMARY:देवउठनी एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 11
+  नवंबर\, सुबह 4:51 से 7:31 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देवउठनी एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271110-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271110T185041Z
+DTEND:20271110T213113Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:देवउठनी एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271113-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:देव दिवाली
+DESCRIPTION:वाराणसी में नदी के घाट 
+ दीयों से जगमगाते हैं।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:देव दिवाली
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271114-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:गुरु नानक जयंती और पूर्ण
+ िमा
+DESCRIPTION:गुरु नानक का जन्मदिन\, ज
+ िन्होंने सिख धर्म की स्थाप
+ ना की।\nपूरे चाँद का दिन।\nBrisban
+ e के समय के अनुसार।\nhttps://easypanchang.co
+ m/hi/purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:गुरु नानक जयंती और पूर्
+ णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271125
+SUMMARY:उत्पन्ना एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय गुरुवार\, 25
+  नवंबर\, सुबह 4:45 से 7:29 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:उत्पन्ना एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271124-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271124T184521Z
+DTEND:20271124T212907Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:उत्पन्ना एकादशी\nBrisbane के 
+ समय के अनुसार।\nhttps://easypanchang.com/hi/ekad
+ ashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271128-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, शनिवार\, 27 नवंबर को 
+ है।\nBrisbane के समय के अनुसार।\nhttps
+ ://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271210
+DTEND;VALUE=DATE:20271211
+SUMMARY:मोक्षदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शनिवार\, 11 
+ दिसंबर\, सुबह 4:46 से 7:24 तक।\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मोक्षदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271210-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271210T184538Z
+DTEND:20271210T212345Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:मोक्षदा एकादशी\nBrisbane के स
+ मय के अनुसार।\nhttps://easypanchang.com/hi/ekadash
+ i-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271212-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:कार्तिगई दीपम
+DESCRIPTION:तमिलनाडु में घरों और मं
+ दिरों में दीये जलाए जाते है
+ ं।\nBrisbane के समय के अनुसार।\nhttps://
+ easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:कार्तिगई दीपम
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271213-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271213
+DTEND;VALUE=DATE:20271214
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
+SUMMARY:सफला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय शुक्रवार\,
+  24 दिसंबर\, दोपहर 1:10 से 3:57 तक।\nBr
+ isbane के समय के अनुसार।\nhttps://easypancha
+ ng.com/hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:सफला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271223-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20271224T031022Z
+DTEND:20271224T055656Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:सफला एकादशी\nBrisbane के समय 
+ के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-kab-h
+ ai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20271228-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20271228
+DTEND;VALUE=DATE:20271229
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nपितरों की पूजा एक 
+ दिन पहले\, सोमवार\, 27 दिसंबर क
+ ो है।\nBrisbane के समय के अनुसार।\nh
+ ttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280108
+DTEND;VALUE=DATE:20280109
+SUMMARY:पौष पुत्रदा एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 9 ज
+ नवरी\, सुबह 5:41 से 7:47 तक।\nBrisbane के
+  समय के अनुसार।\nhttps://easypanchang.com/hi/eka
+ dashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पौष पुत्रदा एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280108-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280108T194128Z
+DTEND:20280108T214634Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:पौष पुत्रदा एकादशी\nBrisbane 
+ के समय के अनुसार।\nhttps://easypanchang.com/
+ hi/ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280112-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280112
+DTEND;VALUE=DATE:20280113
+SUMMARY:पूर्णिमा
+DESCRIPTION:पूरे चाँद का दिन।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ purnima-kab-hai/
+URL:https://easypanchang.com/hi/purnima-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:पूर्णिमा
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280114-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280114
+DTEND;VALUE=DATE:20280115
+SUMMARY:लोहड़ी
+DESCRIPTION:पंजाब का त्योहार। लोग अ
+ लाव जलाते हैं\, गीत गाते हैं 
+ और तिल की मिठाई और पॉपकॉर्न 
+ बाँटते हैं।\nBrisbane के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/aaj-ki-tithi/
+URL:https://easypanchang.com/hi/aaj-ki-tithi/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:लोहड़ी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280115-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280115
+DTEND;VALUE=DATE:20280116
+SUMMARY:मकर संक्रांति और पोंगल
+DESCRIPTION:फसल का त्योहार। यह चंद्
+ रमा से नहीं\, सूर्य से तय होत
+ ा है\, इसलिए इसकी तारीख लगभग 
+ नहीं बदलती।\nBrisbane के समय के अन
+ ुसार।\nhttps://easypanchang.com/hi/makar-sankranti-kab-hai/
+URL:https://easypanchang.com/hi/makar-sankranti-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:मकर संक्रांति और पोंगल
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280122
+DTEND;VALUE=DATE:20280123
+SUMMARY:षटतिला एकादशी
+DESCRIPTION:भगवान विष्णु का व्रत।\n
+ व्रत खोलने का समय रविवार\, 23 
+ जनवरी\, सुबह 5:13 से 7:55 तक।\nBrisbane क
+ े समय के अनुसार।\nhttps://easypanchang.com/hi/
+ ekadashi-kab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:षटतिला एकादशी
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280122-eat-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART:20280122T191231Z
+DTEND:20280122T215514Z
+SUMMARY:व्रत खोलने का समय
+DESCRIPTION:षटतिला एकादशी\nBrisbane के सम
+ य के अनुसार।\nhttps://easypanchang.com/hi/ekadashi-k
+ ab-hai/
+URL:https://easypanchang.com/hi/ekadashi-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:व्रत खोलने का समय
+TRIGGER:PT0S
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:20280126-brisbane-hi@easypanchang.com
+DTSTAMP:20261031T000000Z
+DTSTART;VALUE=DATE:20280126
+DTEND;VALUE=DATE:20280127
+SUMMARY:अमावस्या
+DESCRIPTION:इस दिन चाँद नहीं दिखता।
+  परिवार अपने पितरों को याद क
+ रते हैं।\nBrisbane के समय के अनुसा
+ र।\nhttps://easypanchang.com/hi/amavasya-kab-hai/
+URL:https://easypanchang.com/hi/amavasya-kab-hai/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:अमावस्या
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+END:VCALENDAR
