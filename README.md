@@ -1,6 +1,6 @@
-# What day is it by the Moon?
+# What does the panchang say today?
 
-https://heynish.github.io/panchang/
+https://easypanchang.com/
 
 Today in the panchang, India's calendar of the Moon and the Sun, for any city. See the tithi over the real Moon of tonight, the next Ekadashi and festival, sunrise and sunset, the good times to pray and the weather for them. Drag the Moon around the Earth and see how the calendar works.
 
