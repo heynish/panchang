@@ -726,8 +726,8 @@ DTEND;VALUE=DATE:20270408
 SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
 DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
  ess Durga in spring.\nPrayers 5:44 to 7:26 AM.\nTimes for Varanasi.\nht
- tps://easypanchang.com/navratri/
-URL:https://easypanchang.com/navratri/
+ tps://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -806,8 +806,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r Varanasi.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r Varanasi.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -870,9 +870,9 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 5
- :17 to 9:04 AM.\nTimes for Varanasi.\nhttps://easypanchang.com/tithi-to
- day/
-URL:https://easypanchang.com/tithi-today/
+ :17 to 9:04 AM.\nTimes for Varanasi.\nhttps://easypanchang.com/akshaya-
+ tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

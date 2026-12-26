@@ -735,8 +735,8 @@ DTEND;VALUE=DATE:20270408
 SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
 DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
  ess Durga in spring.\nPrayers 7:06 to 11:17 AM.\nTimes for Miami.\nhttp
- s://easypanchang.com/navratri/
-URL:https://easypanchang.com/navratri/
+ s://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -800,8 +800,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r Miami.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r Miami.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -865,9 +865,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 6
- :39 AM to 1:17 PM.\nTimes for Miami.\nhttps://easypanchang.com/tithi-t
- oday/
-URL:https://easypanchang.com/tithi-today/
+ :39 AM to 1:17 PM.\nTimes for Miami.\nhttps://easypanchang.com/akshaya
+ -tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

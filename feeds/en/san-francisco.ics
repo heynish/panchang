@@ -731,8 +731,8 @@ DTEND;VALUE=DATE:20270408
 SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
 DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
  ess Durga in spring.\nPrayers 6:46 to 11:03 AM.\nTimes for San Francisc
- o.\nhttps://easypanchang.com/navratri/
-URL:https://easypanchang.com/navratri/
+ o.\nhttps://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -797,8 +797,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r San Francisco.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r San Francisco.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -863,8 +863,8 @@ DTEND;VALUE=DATE:20270509
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 6
  :06 AM to 1:06 PM.\nTimes for San Francisco.\nhttps://easypanchang.com
- /tithi-today/
-URL:https://easypanchang.com/tithi-today/
+ /akshaya-tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

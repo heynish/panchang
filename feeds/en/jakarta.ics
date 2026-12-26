@@ -728,8 +728,8 @@ DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Ugadi and Gudi Padwa
 DESCRIPTION:New Year in several parts of India.\nTimes for Jakarta.\nhttp
- s://easypanchang.com/tithi-today/
-URL:https://easypanchang.com/tithi-today/
+ s://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -808,8 +808,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r Jakarta.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r Jakarta.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -872,9 +872,9 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 5
- :53 to 10:34 AM.\nTimes for Jakarta.\nhttps://easypanchang.com/tithi-to
- day/
-URL:https://easypanchang.com/tithi-today/
+ :53 to 10:34 AM.\nTimes for Jakarta.\nhttps://easypanchang.com/akshaya-
+ tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

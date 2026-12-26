@@ -729,8 +729,8 @@ DTSTART;VALUE=DATE:20270408
 DTEND;VALUE=DATE:20270409
 SUMMARY:Ugadi and Gudi Padwa
 DESCRIPTION:New Year in several parts of India.\nTimes for Hong Kong.\nht
- tps://easypanchang.com/tithi-today/
-URL:https://easypanchang.com/tithi-today/
+ tps://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -811,8 +811,8 @@ DTEND;VALUE=DATE:20270422
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nPeople w
  ho fast do so the day before\, on Tuesday\, April 20.\nTimes for Hong Ko
- ng.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ ng.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -875,9 +875,9 @@ DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 5
- :47 to 11:34 AM.\nTimes for Hong Kong.\nhttps://easypanchang.com/tithi-
- today/
-URL:https://easypanchang.com/tithi-today/
+ :47 to 11:34 AM.\nTimes for Hong Kong.\nhttps://easypanchang.com/akshay
+ a-tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

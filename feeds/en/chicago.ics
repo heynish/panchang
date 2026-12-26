@@ -740,8 +740,8 @@ DTEND;VALUE=DATE:20270408
 SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
 DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
  ess Durga in spring.\nPrayers 6:24 to 10:43 AM.\nTimes for Chicago.\nht
- tps://easypanchang.com/navratri/
-URL:https://easypanchang.com/navratri/
+ tps://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -805,8 +805,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r Chicago.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r Chicago.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -870,9 +870,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 5
- :38 AM to 12:47 PM.\nTimes for Chicago.\nhttps://easypanchang.com/tith
- i-today/
-URL:https://easypanchang.com/tithi-today/
+ :38 AM to 12:47 PM.\nTimes for Chicago.\nhttps://easypanchang.com/aksh
+ aya-tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY

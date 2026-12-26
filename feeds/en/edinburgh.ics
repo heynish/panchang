@@ -741,8 +741,8 @@ DTEND;VALUE=DATE:20270408
 SUMMARY:Ugadi and Gudi Padwa and Chaitra Navratri begins
 DESCRIPTION:New Year in several parts of India.\nNine nights for the godd
  ess Durga in spring.\nPrayers 6:29 to 11:00 AM.\nTimes for Edinburgh.\n
- https://easypanchang.com/navratri/
-URL:https://easypanchang.com/navratri/
+ https://easypanchang.com/ugadi-gudi-padwa/
+URL:https://easypanchang.com/ugadi-gudi-padwa/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -823,8 +823,8 @@ DTSTART;VALUE=DATE:20270420
 DTEND;VALUE=DATE:20270421
 SUMMARY:Hanuman Jayanti and Purnima
 DESCRIPTION:The birthday of Hanuman.\nThe day of the full Moon.\nTimes fo
- r Edinburgh.\nhttps://easypanchang.com/purnima/
-URL:https://easypanchang.com/purnima/
+ r Edinburgh.\nhttps://easypanchang.com/hanuman-jayanti/
+URL:https://easypanchang.com/hanuman-jayanti/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -888,9 +888,9 @@ DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Akshaya Tritiya
 DESCRIPTION:A day for new beginnings\, giving and buying gold.\nPrayers 7
- :13 AM to 1:10 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/tit
- hi-today/
-URL:https://easypanchang.com/tithi-today/
+ :13 AM to 1:10 PM.\nTimes for Edinburgh.\nhttps://easypanchang.com/aks
+ haya-tritiya/
+URL:https://easypanchang.com/akshaya-tritiya/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
