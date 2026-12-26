@@ -110,8 +110,7 @@ h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 #lead{margin-top:10px;font-size:18px;line-height:1.42;text-wrap:pretty}
 #mid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 72px;padding-top:26px}
 #hours{list-style:none;margin:22px 0 0;padding:0}
-#hours{--w:92px}
-#hours.ampm{--w:104px}
+#hours{--w:104px}
 #hours li{display:grid;grid-template-columns:12px var(--w) minmax(0,1fr) 54px;gap:0 18px;position:relative;padding:15px 0 14px}
 #hours li>i{position:absolute;left:0;top:0;bottom:0;width:12px}
 #hours li:first-child>i{border-radius:6px 6px 0 0}
@@ -158,6 +157,8 @@ footer>div{max-width:1368px;margin:0 auto;columns:2;column-gap:48px}
 footer h2{font-size:24px;font-stretch:100%;letter-spacing:0;font-weight:700;max-width:1368px;margin:0 auto 12px}
 footer p{margin:0 0 10px;break-inside:avoid}
 footer a{white-space:nowrap;color:inherit;text-underline-offset:3px}
+footer .legal{max-width:1368px;margin:22px auto 0;padding-top:16px;border-top:1px solid #1d4d5b;display:flex;flex-wrap:wrap;gap:6px 30px}
+footer .legal a{font-weight:600}
 
 dialog{border:0;padding:0;border-radius:14px;width:min(560px,calc(100vw - 24px));max-height:86vh;overflow:auto;background:var(--ivory);color:#08303c;margin:7vh auto auto;box-shadow:0 30px 90px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(3,24,31,.72)}
@@ -212,8 +213,7 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
   .part{padding-top:38px}
   #mid{display:block}
   #soon{margin-top:44px}
-  #hours{--w:74px}
-  #hours.ampm{--w:92px}
+  #hours{--w:92px}
   #hours li{grid-template-columns:12px var(--w) minmax(0,1fr) 38px;gap:0 12px}
   .h b,.w b{font-size:19px}
   .w em{display:table;margin:3px 0 4px}
@@ -232,11 +232,11 @@ body{line-height:1.55}
 h1,.fest b,.w b,.h b,#list b,#guide .next b{line-height:1.4}
 h2{letter-spacing:0;line-height:1.3;font-size:34px}
 dialog h2{line-height:1.35}
-#hours,#hours.ampm{--w:134px}
+#hours{--w:134px}
 .h b{font-size:20px}
 #list svg{align-self:start;margin-top:4px}
 @media (max-height:760px) and (min-width:901px){#name{margin-top:4px}#deva{font-size:24px}.fest,#how p{line-height:1.5}}
-@media (max-width:900px){h2{font-size:28px}#hours,#hours.ampm{--w:112px}.h b{font-size:17.5px}#deva{font-size:25px}}
+@media (max-width:900px){h2{font-size:28px}#hours{--w:112px}.h b{font-size:17.5px}#deva{font-size:25px}}
 </style>
 </head>
 <body>
@@ -272,9 +272,9 @@ dialog h2{line-height:1.35}
 <p>जब आप कोई दूसरा दिन चुनते हैं, तो वहाँ सूर्योदय के समय की तिथि दिखती है, क्योंकि वही उस दिन की तिथि मानी जाती है।</p>
 <p>आसमान वाले चित्र में आकार और दूरियाँ असली अनुपात में नहीं हैं, पर कोण असली हैं। आसमान में चलते हुए चाँद थोड़ा झुकता है, यहाँ वह हमेशा सीधा दिखता है।</p>
 <p>चंद्रमा और पृथ्वी के चित्र <a href="https://svs.gsfc.nasa.gov/4720/">NASA</a> से, तारे <a href="https://www.cosmos.esa.int/web/hipparcos">ESA</a> से, तारों की आकृतियाँ <a href="https://github.com/Stellarium/stellarium-skycultures">Stellarium</a> (CC BY-SA) से, शहर <a href="https://www.geonames.org">GeoNames</a> (CC BY) से और पंचांग की गणना <a href="https://www.npmjs.com/package/@ishubhamx/panchangam-js">panchangam-js</a> (MIT) से ली गई है।</p>
-<p>मौसम की जानकारी <a href="https://open-meteo.com/">Open-Meteo</a> से आती है, और जवाब न मिलने पर <a href="https://www.met.no/en">MET Norway</a> से (दोनों CC BY)। उन्हें शहर की मोटी जगह ही भेजी जाती है, लगभग 10 किलोमीटर तक सही।</p><p>हम यह गिनते हैं कि कितने लोग इस साइट पर आते हैं। इसके लिए Google Analytics और उसकी कुकीज़ का उपयोग होता है। यूरोप से आने वालों को नहीं गिना जाता।</p></div></footer>
+<p>मौसम की जानकारी <a href="https://open-meteo.com/">Open-Meteo</a> से आती है, और जवाब न मिलने पर <a href="https://www.met.no/en">MET Norway</a> से (दोनों CC BY)। उन्हें शहर की मोटी जगह ही भेजी जाती है, लगभग 10 किलोमीटर तक सही।</p></div><p class="legal"><span>इस साइट पर आने वालों की गिनती Google Analytics से होती है। यूरोप में पहले पूछा जाता है।</span><a href="hi/about/">Easy Panchang के बारे में</a><a href="hi/about/#privacy">प्राइवेसी और कुकीज</a></p></footer>
 <dialog id="dlg"><div id="pick"><h2>आप कहाँ हैं?</h2><input id="q" type="text" placeholder="शहर का नाम लिखें" aria-label="शहर" autocomplete="off" spellcheck="false" enterkeyhint="search"><button id="here">मेरी लोकेशन लें</button><p id="msg" hidden></p><ul id="res"></ul></div></dialog>
 <dialog id="gd"><div id="guide"></div></dialog>
-<script type="module" src="app.js?my4n0wwc"></script>
+<script type="module" src="app.js?my4o0ztr"></script>
 </body>
 </html>

@@ -109,8 +109,7 @@ h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 #lead{margin-top:10px;font-size:18px;line-height:1.42;text-wrap:pretty}
 #mid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:0 72px;padding-top:26px}
 #hours{list-style:none;margin:22px 0 0;padding:0}
-#hours{--w:92px}
-#hours.ampm{--w:104px}
+#hours{--w:104px}
 #hours li{display:grid;grid-template-columns:12px var(--w) minmax(0,1fr) 54px;gap:0 18px;position:relative;padding:15px 0 14px}
 #hours li>i{position:absolute;left:0;top:0;bottom:0;width:12px}
 #hours li:first-child>i{border-radius:6px 6px 0 0}
@@ -157,6 +156,8 @@ footer>div{max-width:1368px;margin:0 auto;columns:2;column-gap:48px}
 footer h2{font-size:24px;font-stretch:100%;letter-spacing:0;font-weight:700;max-width:1368px;margin:0 auto 12px}
 footer p{margin:0 0 10px;break-inside:avoid}
 footer a{white-space:nowrap;color:inherit;text-underline-offset:3px}
+footer .legal{max-width:1368px;margin:22px auto 0;padding-top:16px;border-top:1px solid #1d4d5b;display:flex;flex-wrap:wrap;gap:6px 30px}
+footer .legal a{font-weight:600}
 
 dialog{border:0;padding:0;border-radius:14px;width:min(560px,calc(100vw - 24px));max-height:86vh;overflow:auto;background:var(--ivory);color:#08303c;margin:7vh auto auto;box-shadow:0 30px 90px rgba(0,0,0,.5)}
 dialog::backdrop{background:rgba(3,24,31,.72)}
@@ -211,8 +212,7 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
   .part{padding-top:38px}
   #mid{display:block}
   #soon{margin-top:44px}
-  #hours{--w:74px}
-  #hours.ampm{--w:92px}
+  #hours{--w:92px}
   #hours li{grid-template-columns:12px var(--w) minmax(0,1fr) 38px;gap:0 12px}
   .h b,.w b{font-size:19px}
   .w em{display:table;margin:3px 0 4px}
@@ -259,9 +259,9 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <p>When you pick another day you see the tithi at sunrise there, because that one gives the day its name.</p>
 <p>In the sky the sizes and distances are not to scale. The angles are real. The Moon leans as it crosses the sky, and here it always stands upright.</p>
 <p>The Moon and the Earth come from <a href="https://svs.gsfc.nasa.gov/4720/">NASA</a>, the stars from <a href="https://www.cosmos.esa.int/web/hipparcos">ESA</a>, the star figures from <a href="https://github.com/Stellarium/stellarium-skycultures">Stellarium</a> (CC BY-SA), the cities from <a href="https://www.geonames.org">GeoNames</a> (CC BY) and the calendar from <a href="https://www.npmjs.com/package/@ishubhamx/panchangam-js">panchangam-js</a> (MIT).</p>
-<p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p><p>We count visits with Google Analytics, which uses cookies. Visitors in Europe are not counted.</p></div></footer>
+<p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p></div><p class="legal"><span>Visits are counted with Google Analytics. In Europe you are asked first.</span><a href="about/">About Easy Panchang</a><a href="about/#privacy">Privacy and cookies</a></p></footer>
 <dialog id="dlg"><div id="pick"><h2>Where are you?</h2><input id="q" type="text" placeholder="Type a city" aria-label="City" autocomplete="off" spellcheck="false" enterkeyhint="search"><button id="here">Use my location</button><p id="msg" hidden></p><ul id="res"></ul></div></dialog>
 <dialog id="gd"><div id="guide"></div></dialog>
-<script type="module" src="app.js?my4n0wwc"></script>
+<script type="module" src="app.js?my4o0ztr"></script>
 </body>
 </html>
