@@ -1,7 +1,7 @@
 {
   "name": "आसान पंचांग",
   "short_name": "पंचांग",
-  "description": "आज का पंचांग क्या कहता है?",
+  "description": "आज क्या है? आज का पंचांग",
   "lang": "hi",
   "id": "/hi/",
   "start_url": "./",
