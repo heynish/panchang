@@ -6,6 +6,9 @@
 <title>What does the panchang say today? Easy Panchang for your city</title>
 <meta name="description" content="See today's tithi, nakshatra and festivals for your city, over the real Moon of tonight. Drag the Moon around the Earth and see how the panchang, India's calendar of the Moon and the Sun, works.">
 <link rel="canonical" href="https://easypanchang.com/">
+<link rel="alternate" hreflang="en" href="https://easypanchang.com/">
+<link rel="alternate" hreflang="hi" href="https://easypanchang.com/hi/">
+<link rel="alternate" hreflang="x-default" href="https://easypanchang.com/">
 <meta property="og:title" content="What does the panchang say today?">
 <meta property="og:description" content="Today in the panchang, India's calendar of the Moon and the Sun, for your city. See the tithi, the next Ekadashi and festival, and the good times to pray.">
 <meta property="og:image" content="https://easypanchang.com/share.jpg">
@@ -19,6 +22,7 @@
 <meta name="apple-mobile-web-app-title" content="Panchang">
 <link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="manifest" href="panchang.webmanifest">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d5a70'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23f7f1e3'/%3E%3Cpath d='M16 6a10 10 0 0 0 0 20 14 14 0 0 1 0-20z' fill='%23ffb627'/%3E%3C/svg%3E">
 <link rel="preload" href="anek-latin.woff2" as="font" type="font/woff2" crossorigin>
 <style>
@@ -55,6 +59,10 @@ h3{margin:0;font-size:22px;font-weight:700;line-height:1.25}
 #in span{position:absolute;left:50%;top:calc(100% + 9px);transform:translateX(-50%);white-space:nowrap;font-weight:600;font-size:16px}
 h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 #where{margin-top:3px}
+#top{position:absolute;right:var(--x);top:30px;z-index:2;font-weight:600}
+#top a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px;padding:6px 0}
+#top a:hover{color:var(--gold)}
+#toPhone{display:none}
 #where button{text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;font-weight:600}
 #where button:hover{color:var(--gold)}
 #name{margin:min(3vh,26px) 0 0 -4px;font-size:var(--fs,96px);line-height:1;font-weight:800;font-stretch:125%;letter-spacing:-.035em;white-space:nowrap}
@@ -131,6 +139,19 @@ h1{margin:0;font-size:25px;font-weight:600;line-height:1.15}
 #more dt{font-size:21px;font-weight:700;line-height:1.3}
 #more dd{margin:0;font-size:17px}
 #more dd b{display:block;font-size:19px;color:var(--gold);font-weight:600}
+#phone .in{display:flex;gap:22px;align-items:center;margin-top:18px;max-width:640px;font-size:19px;line-height:1.4}
+#phone img{border-radius:20px;flex:none;box-shadow:0 0 0 1.5px #4b93a8}
+#phone .go{margin-top:20px}
+#phone.easy .os{display:none}
+.os{display:grid;grid-template-columns:1fr 1fr;gap:0 72px;margin-top:28px}
+.os ol{list-style:none;counter-reset:s;margin:8px 0 0;padding:0}
+.os li{counter-increment:s;position:relative;padding:13px 0 12px 46px;border-top:1px solid #2b6374;line-height:1.4;text-wrap:pretty}
+.os li::before{content:counter(s);position:absolute;left:0;top:11px;font-size:24px;line-height:1.2;font-weight:800;color:var(--gold)}
+.os li b{font-weight:700}
+.os svg{width:23px;height:23px;vertical-align:-4px;margin:0 1px}
+[data-os=ios] #android,[data-os=android] #ios{display:none}
+[data-os] .os{grid-template-columns:minmax(0,640px)}
+@media (display-mode:standalone){#phone,#toPhone{display:none!important}}
 footer{background:var(--floor);padding:34px var(--x) 44px;font-size:16.5px}
 footer>div{max-width:1368px;margin:0 auto;columns:2;column-gap:48px}
 footer h2{font-size:24px;font-stretch:100%;letter-spacing:0;font-weight:700;max-width:1368px;margin:0 auto 12px}
@@ -173,6 +194,9 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
   #stage{position:relative;inset:auto;width:calc(100% + 40px);margin:0 -20px;height:min(44svh,370px);flex:none}
   .sky #stage{height:calc(100vw + 50px);max-height:560px}
   h1{font-size:21px}
+  #top{position:static;display:flex;justify-content:space-between;width:100%;margin-bottom:8px;font-size:17px;line-height:1.3}
+  #toPhone{display:block}
+  .os{grid-template-columns:1fr;gap:32px}
   #name{margin-top:0}
   .sky #name{margin-top:8px}
   #plain{font-size:20px}
@@ -205,6 +229,7 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <body>
 <main>
 <section id="hero">
+  <p id="top"><a id="toPhone" href="#phone">Put it on your phone</a><a id="lang" href="hi/" hreflang="hi" lang="hi">हिंदी</a></p>
   <div id="head"><h1>What does the panchang say today?</h1><p id="where"><span id="date"></span> in <button id="city"></button></p></div>
   <div id="stage"><canvas id="c" tabindex="0" role="slider" aria-label="The Moon. Use the left and right keys to go one day back or on" aria-valuemin="1" aria-valuemax="30" aria-valuenow="1"></canvas>
   <div id="pins" aria-hidden="true"><span id="pS" hidden>Sun</span><span id="pE" hidden>Earth</span><span id="pN" hidden></span><span id="halo" hidden></span><span id="grab" hidden>Drag the Moon</span></div><div id="in" hidden><span id="inS"></span></div></div>
@@ -222,6 +247,10 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <div class="part" id="mid"><section id="pray"><h2 id="prayH"></h2><p id="lead"></p><ol id="hours"></ol></section>
 <section id="soon"><h2>Coming up</h2><div id="list"></div></section></div>
 <section class="part" id="more"><h2>What the words mean</h2><dl id="words"></dl></section>
+<section class="part" id="phone"><h2>Put the panchang on your phone</h2><div class="in"><img src="icon-192.png" width="84" height="84" alt=""><p>It gets its own icon and opens like an app. There is nothing to download from a store.</p></div>
+<button class="go" id="install" hidden>Add it to my home screen</button>
+<div class="os"><div id="ios"><h3>iPhone and iPad</h3><ol><li>Open easypanchang.com in Safari.</li><li>Tap the Share button <svg viewBox="4 1 16 22" style="width:17px" aria-hidden="true"><path d="M12 15V3.5M7.8 7.3 12 3.2l4.2 4.1M8 10.5H5.5v10h13v-10H16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>. If you do not see it, tap the menu button next to the address first.</li><li>Scroll down and tap <b>Add to Home Screen</b>.</li><li>Leave <b>Open as Web App</b> switched on and tap <b>Add</b>.</li></ol></div>
+<div id="android"><h3>Android</h3><ol><li>Open easypanchang.com in Chrome.</li><li>Tap the three dots <svg viewBox="8 1 8 22" style="width:9px" aria-hidden="true"><g fill="currentColor"><circle cx="12" cy="5" r="2.1"/><circle cx="12" cy="12" r="2.1"/><circle cx="12" cy="19" r="2.1"/></g></svg> next to the address.</li><li>Tap <b>Install and create shortcut</b>. Older phones say <b>Add to Home screen</b>.</li><li>Tap <b>Install</b>.</li></ol></div></div></section>
 </main>
 <nav class="part" id="pages"><h2>Pages to save or share</h2><p><a href="tithi-today/">Today's tithi</a><a href="ekadashi/">All Ekadashi dates</a><a href="purnima/">All Purnima dates</a><a href="amavasya/">All Amavasya dates</a><a href="holi/">When is Holi?</a></p><p lang="hi"><a href="hi/aaj-ki-tithi/">आज की तिथि</a><a href="hi/ekadashi-kab-hai/">एकादशी कब है?</a><a href="hi/purnima-kab-hai/">पूर्णिमा कब है?</a><a href="hi/amavasya-kab-hai/">अमावस्या कब है?</a><a href="hi/holi-kab-hai/">होली कब है?</a></p></nav>
 <footer><h2>About the times</h2><div>
@@ -230,9 +259,9 @@ dialog h2{font-size:27px;font-stretch:100%;letter-spacing:0;font-weight:700;line
 <p>When you pick another day you see the tithi at sunrise there, because that one gives the day its name.</p>
 <p>In the sky the sizes and distances are not to scale. The angles are real. The Moon leans as it crosses the sky, and here it always stands upright.</p>
 <p>The Moon and the Earth come from <a href="https://svs.gsfc.nasa.gov/4720/">NASA</a>, the stars from <a href="https://www.cosmos.esa.int/web/hipparcos">ESA</a>, the star figures from <a href="https://github.com/Stellarium/stellarium-skycultures">Stellarium</a> (CC BY-SA), the cities from <a href="https://www.geonames.org">GeoNames</a> (CC BY) and the calendar from <a href="https://www.npmjs.com/package/@ishubhamx/panchangam-js">panchangam-js</a> (MIT).</p>
-<p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p></div></footer>
+<p>The weather comes from <a href="https://open-meteo.com/">Open-Meteo</a>, or from <a href="https://www.met.no/en">MET Norway</a> when that one does not answer (both CC BY). They receive the rough position of the city, to about 10 km.</p><p>We count visits with Google Analytics, which uses cookies. Visitors in Europe are not counted.</p></div></footer>
 <dialog id="dlg"><div id="pick"><h2>Where are you?</h2><input id="q" type="text" placeholder="Type a city" aria-label="City" autocomplete="off" spellcheck="false" enterkeyhint="search"><button id="here">Use my location</button><p id="msg" hidden></p><ul id="res"></ul></div></dialog>
 <dialog id="gd"><div id="guide"></div></dialog>
-<script type="module" src="app.js?my4kyokl"></script>
+<script type="module" src="app.js?my4n0wwc"></script>
 </body>
 </html>
